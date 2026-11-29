@@ -1,0 +1,6038 @@
+{
+  "A1": {
+    "vocab": [
+      {
+        "es": "Hallo",
+        "ar": "مرحباً"
+      },
+      {
+        "es": "Goedemorgen",
+        "ar": "صباح الخير"
+      },
+      {
+        "es": "Goedenavond",
+        "ar": "مساء الخير"
+      },
+      {
+        "es": "Tot ziens",
+        "ar": "إلى اللقاء"
+      },
+      {
+        "es": "Bedankt",
+        "ar": "شكراً"
+      },
+      {
+        "es": "Alstublieft",
+        "ar": "من فضلك"
+      },
+      {
+        "es": "Ja",
+        "ar": "نعم"
+      },
+      {
+        "es": "Nee",
+        "ar": "لا"
+      },
+      {
+        "es": "Pardon",
+        "ar": "عذراً"
+      },
+      {
+        "es": "Doei",
+        "ar": "وداعاً"
+      },
+      {
+        "es": "de moeder",
+        "ar": "الأم"
+      },
+      {
+        "es": "de vader",
+        "ar": "الأب"
+      },
+      {
+        "es": "de broer",
+        "ar": "الأخ"
+      },
+      {
+        "es": "de zus",
+        "ar": "الأخت"
+      },
+      {
+        "es": "de zoon",
+        "ar": "الابن"
+      },
+      {
+        "es": "de dochter",
+        "ar": "الابنة"
+      },
+      {
+        "es": "de familie",
+        "ar": "العائلة"
+      },
+      {
+        "es": "de opa",
+        "ar": "الجد"
+      },
+      {
+        "es": "de oma",
+        "ar": "الجدة"
+      },
+      {
+        "es": "het kind",
+        "ar": "الطفل"
+      },
+      {
+        "es": "het huis",
+        "ar": "المنزل"
+      },
+      {
+        "es": "de kamer",
+        "ar": "الغرفة"
+      },
+      {
+        "es": "de keuken",
+        "ar": "المطبخ"
+      },
+      {
+        "es": "de deur",
+        "ar": "الباب"
+      },
+      {
+        "es": "het raam",
+        "ar": "النافذة"
+      },
+      {
+        "es": "de tafel",
+        "ar": "الطاولة"
+      },
+      {
+        "es": "de stoel",
+        "ar": "الكرسي"
+      },
+      {
+        "es": "het bed",
+        "ar": "السرير"
+      },
+      {
+        "es": "de sleutel",
+        "ar": "المفتاح"
+      },
+      {
+        "es": "de lamp",
+        "ar": "المصباح"
+      },
+      {
+        "es": "het water",
+        "ar": "الماء"
+      },
+      {
+        "es": "het brood",
+        "ar": "الخبز"
+      },
+      {
+        "es": "de melk",
+        "ar": "الحليب"
+      },
+      {
+        "es": "de thee",
+        "ar": "الشاي"
+      },
+      {
+        "es": "de koffie",
+        "ar": "القهوة"
+      },
+      {
+        "es": "de kaas",
+        "ar": "الجبن"
+      },
+      {
+        "es": "de appel",
+        "ar": "التفاحة"
+      },
+      {
+        "es": "de soep",
+        "ar": "الحساء"
+      },
+      {
+        "es": "de rijst",
+        "ar": "الأرز"
+      },
+      {
+        "es": "het ei",
+        "ar": "البيضة"
+      },
+      {
+        "es": "het overhemd",
+        "ar": "القميص"
+      },
+      {
+        "es": "de broek",
+        "ar": "البنطال"
+      },
+      {
+        "es": "de jurk",
+        "ar": "الفستان"
+      },
+      {
+        "es": "het jasje",
+        "ar": "السترة"
+      },
+      {
+        "es": "de schoenen",
+        "ar": "الأحذية"
+      },
+      {
+        "es": "de hoed",
+        "ar": "القبعة"
+      },
+      {
+        "es": "de tas",
+        "ar": "الحقيبة"
+      },
+      {
+        "es": "de sokken",
+        "ar": "الجوارب"
+      },
+      {
+        "es": "de rok",
+        "ar": "التنورة"
+      },
+      {
+        "es": "de jas",
+        "ar": "المعطف"
+      },
+      {
+        "es": "de straat",
+        "ar": "الشارع"
+      },
+      {
+        "es": "de stad",
+        "ar": "المدينة"
+      },
+      {
+        "es": "de winkel",
+        "ar": "المتجر"
+      },
+      {
+        "es": "de school",
+        "ar": "المدرسة"
+      },
+      {
+        "es": "de bank",
+        "ar": "المصرف"
+      },
+      {
+        "es": "de apotheek",
+        "ar": "الصيدلية"
+      },
+      {
+        "es": "het park",
+        "ar": "الحديقة العامة"
+      },
+      {
+        "es": "de metro",
+        "ar": "المترو"
+      },
+      {
+        "es": "de bus",
+        "ar": "الحافلة"
+      },
+      {
+        "es": "de taxi",
+        "ar": "سيارة الأجرة"
+      },
+      {
+        "es": "vandaag",
+        "ar": "اليوم"
+      },
+      {
+        "es": "morgen",
+        "ar": "غداً"
+      },
+      {
+        "es": "gisteren",
+        "ar": "أمس"
+      },
+      {
+        "es": "de ochtend",
+        "ar": "الصباح"
+      },
+      {
+        "es": "de avond",
+        "ar": "المساء"
+      },
+      {
+        "es": "de dag",
+        "ar": "النهار"
+      },
+      {
+        "es": "de nacht",
+        "ar": "الليل"
+      },
+      {
+        "es": "het uur",
+        "ar": "الساعة الزمنية"
+      },
+      {
+        "es": "de week",
+        "ar": "الأسبوع"
+      },
+      {
+        "es": "de maand",
+        "ar": "الشهر"
+      },
+      {
+        "es": "zijn",
+        "ar": "يكون"
+      },
+      {
+        "es": "hebben",
+        "ar": "يمتلك"
+      },
+      {
+        "es": "wonen",
+        "ar": "يسكن"
+      },
+      {
+        "es": "komen",
+        "ar": "يأتي"
+      },
+      {
+        "es": "gaan",
+        "ar": "يذهب"
+      },
+      {
+        "es": "eten",
+        "ar": "يأكل"
+      },
+      {
+        "es": "drinken",
+        "ar": "يشرب"
+      },
+      {
+        "es": "lezen",
+        "ar": "يقرأ"
+      },
+      {
+        "es": "schrijven",
+        "ar": "يكتب"
+      },
+      {
+        "es": "leren",
+        "ar": "يتعلم"
+      },
+      {
+        "es": "groot",
+        "ar": "كبير"
+      },
+      {
+        "es": "klein",
+        "ar": "صغير"
+      },
+      {
+        "es": "goed",
+        "ar": "جيد"
+      },
+      {
+        "es": "slecht",
+        "ar": "سيئ"
+      },
+      {
+        "es": "oud",
+        "ar": "قديم أو كبير السن"
+      },
+      {
+        "es": "nieuw",
+        "ar": "جديد"
+      },
+      {
+        "es": "warm",
+        "ar": "دافئ"
+      },
+      {
+        "es": "koud",
+        "ar": "بارد"
+      },
+      {
+        "es": "duur",
+        "ar": "غالي"
+      },
+      {
+        "es": "goedkoop",
+        "ar": "رخيص"
+      },
+      {
+        "es": "rood",
+        "ar": "أحمر"
+      },
+      {
+        "es": "blauw",
+        "ar": "أزرق"
+      },
+      {
+        "es": "groen",
+        "ar": "أخضر"
+      },
+      {
+        "es": "geel",
+        "ar": "أصفر"
+      },
+      {
+        "es": "zwart",
+        "ar": "أسود"
+      },
+      {
+        "es": "wit",
+        "ar": "أبيض"
+      },
+      {
+        "es": "één",
+        "ar": "واحد"
+      },
+      {
+        "es": "twee",
+        "ar": "اثنان"
+      },
+      {
+        "es": "drie",
+        "ar": "ثلاثة"
+      },
+      {
+        "es": "tien",
+        "ar": "عشرة"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التحيات",
+        "cue": "Hallo",
+        "ar": "مرحباً",
+        "prompt": "Maak een korte zin met ‘Hallo’ en zeg die hardop."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Goedemorgen",
+        "ar": "صباح الخير",
+        "prompt": "Gebruik ‘Goedemorgen’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Goedenavond",
+        "ar": "مساء الخير",
+        "prompt": "Stel een eenvoudige vraag met ‘Goedenavond’ en geef antwoord."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Tot ziens",
+        "ar": "إلى اللقاء",
+        "prompt": "Vertaal de betekenis van ‘Tot ziens’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Bedankt",
+        "ar": "شكراً",
+        "prompt": "Speel een kort rollenspel waarin je ‘Bedankt’ gebruikt."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Alstublieft",
+        "ar": "من فضلك",
+        "prompt": "Maak een korte zin met ‘Alstublieft’ en zeg die hardop."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Ja",
+        "ar": "نعم",
+        "prompt": "Gebruik ‘Ja’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Nee",
+        "ar": "لا",
+        "prompt": "Stel een eenvoudige vraag met ‘Nee’ en geef antwoord."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Pardon",
+        "ar": "عذراً",
+        "prompt": "Vertaal de betekenis van ‘Pardon’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "Doei",
+        "ar": "وداعاً",
+        "prompt": "Speel een kort rollenspel waarin je ‘Doei’ gebruikt."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de moeder",
+        "ar": "الأم",
+        "prompt": "Maak een korte zin met ‘de moeder’ en zeg die hardop."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de vader",
+        "ar": "الأب",
+        "prompt": "Gebruik ‘de vader’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de broer",
+        "ar": "الأخ",
+        "prompt": "Stel een eenvoudige vraag met ‘de broer’ en geef antwoord."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de zus",
+        "ar": "الأخت",
+        "prompt": "Vertaal de betekenis van ‘de zus’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de zoon",
+        "ar": "الابن",
+        "prompt": "Speel een kort rollenspel waarin je ‘de zoon’ gebruikt."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de dochter",
+        "ar": "الابنة",
+        "prompt": "Maak een korte zin met ‘de dochter’ en zeg die hardop."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de familie",
+        "ar": "العائلة",
+        "prompt": "Gebruik ‘de familie’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de opa",
+        "ar": "الجد",
+        "prompt": "Stel een eenvoudige vraag met ‘de opa’ en geef antwoord."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "de oma",
+        "ar": "الجدة",
+        "prompt": "Vertaal de betekenis van ‘de oma’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "het kind",
+        "ar": "الطفل",
+        "prompt": "Speel een kort rollenspel waarin je ‘het kind’ gebruikt."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "het huis",
+        "ar": "المنزل",
+        "prompt": "Maak een korte zin met ‘het huis’ en zeg die hardop."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de kamer",
+        "ar": "الغرفة",
+        "prompt": "Gebruik ‘de kamer’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de keuken",
+        "ar": "المطبخ",
+        "prompt": "Stel een eenvoudige vraag met ‘de keuken’ en geef antwoord."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de deur",
+        "ar": "الباب",
+        "prompt": "Vertaal de betekenis van ‘de deur’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "het raam",
+        "ar": "النافذة",
+        "prompt": "Speel een kort rollenspel waarin je ‘het raam’ gebruikt."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de tafel",
+        "ar": "الطاولة",
+        "prompt": "Maak een korte zin met ‘de tafel’ en zeg die hardop."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de stoel",
+        "ar": "الكرسي",
+        "prompt": "Gebruik ‘de stoel’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "het bed",
+        "ar": "السرير",
+        "prompt": "Stel een eenvoudige vraag met ‘het bed’ en geef antwoord."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de sleutel",
+        "ar": "المفتاح",
+        "prompt": "Vertaal de betekenis van ‘de sleutel’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de lamp",
+        "ar": "المصباح",
+        "prompt": "Speel een kort rollenspel waarin je ‘de lamp’ gebruikt."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "het water",
+        "ar": "الماء",
+        "prompt": "Maak een korte zin met ‘het water’ en zeg die hardop."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "het brood",
+        "ar": "الخبز",
+        "prompt": "Gebruik ‘het brood’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "de melk",
+        "ar": "الحليب",
+        "prompt": "Stel een eenvoudige vraag met ‘de melk’ en geef antwoord."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "de thee",
+        "ar": "الشاي",
+        "prompt": "Vertaal de betekenis van ‘de thee’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "de koffie",
+        "ar": "القهوة",
+        "prompt": "Speel een kort rollenspel waarin je ‘de koffie’ gebruikt."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "de kaas",
+        "ar": "الجبن",
+        "prompt": "Maak een korte zin met ‘de kaas’ en zeg die hardop."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "de appel",
+        "ar": "التفاحة",
+        "prompt": "Gebruik ‘de appel’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "de soep",
+        "ar": "الحساء",
+        "prompt": "Stel een eenvoudige vraag met ‘de soep’ en geef antwoord."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "de rijst",
+        "ar": "الأرز",
+        "prompt": "Vertaal de betekenis van ‘de rijst’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "het ei",
+        "ar": "البيضة",
+        "prompt": "Speel een kort rollenspel waarin je ‘het ei’ gebruikt."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "het overhemd",
+        "ar": "القميص",
+        "prompt": "Maak een korte zin met ‘het overhemd’ en zeg die hardop."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de broek",
+        "ar": "البنطال",
+        "prompt": "Gebruik ‘de broek’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de jurk",
+        "ar": "الفستان",
+        "prompt": "Stel een eenvoudige vraag met ‘de jurk’ en geef antwoord."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "het jasje",
+        "ar": "السترة",
+        "prompt": "Vertaal de betekenis van ‘het jasje’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de schoenen",
+        "ar": "الأحذية",
+        "prompt": "Speel een kort rollenspel waarin je ‘de schoenen’ gebruikt."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de hoed",
+        "ar": "القبعة",
+        "prompt": "Maak een korte zin met ‘de hoed’ en zeg die hardop."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de tas",
+        "ar": "الحقيبة",
+        "prompt": "Gebruik ‘de tas’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de sokken",
+        "ar": "الجوارب",
+        "prompt": "Stel een eenvoudige vraag met ‘de sokken’ en geef antwoord."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de rok",
+        "ar": "التنورة",
+        "prompt": "Vertaal de betekenis van ‘de rok’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "de jas",
+        "ar": "المعطف",
+        "prompt": "Speel een kort rollenspel waarin je ‘de jas’ gebruikt."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de straat",
+        "ar": "الشارع",
+        "prompt": "Maak een korte zin met ‘de straat’ en zeg die hardop."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de stad",
+        "ar": "المدينة",
+        "prompt": "Gebruik ‘de stad’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de winkel",
+        "ar": "المتجر",
+        "prompt": "Stel een eenvoudige vraag met ‘de winkel’ en geef antwoord."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de school",
+        "ar": "المدرسة",
+        "prompt": "Vertaal de betekenis van ‘de school’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de bank",
+        "ar": "المصرف",
+        "prompt": "Speel een kort rollenspel waarin je ‘de bank’ gebruikt."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de apotheek",
+        "ar": "الصيدلية",
+        "prompt": "Maak een korte zin met ‘de apotheek’ en zeg die hardop."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "het park",
+        "ar": "الحديقة العامة",
+        "prompt": "Gebruik ‘het park’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de metro",
+        "ar": "المترو",
+        "prompt": "Stel een eenvoudige vraag met ‘de metro’ en geef antwoord."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de bus",
+        "ar": "الحافلة",
+        "prompt": "Vertaal de betekenis van ‘de bus’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "de taxi",
+        "ar": "سيارة الأجرة",
+        "prompt": "Speel een kort rollenspel waarin je ‘de taxi’ gebruikt."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "vandaag",
+        "ar": "اليوم",
+        "prompt": "Maak een korte zin met ‘vandaag’ en zeg die hardop."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "morgen",
+        "ar": "غداً",
+        "prompt": "Gebruik ‘morgen’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "gisteren",
+        "ar": "أمس",
+        "prompt": "Stel een eenvoudige vraag met ‘gisteren’ en geef antwoord."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "de ochtend",
+        "ar": "الصباح",
+        "prompt": "Vertaal de betekenis van ‘de ochtend’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "de avond",
+        "ar": "المساء",
+        "prompt": "Speel een kort rollenspel waarin je ‘de avond’ gebruikt."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "de dag",
+        "ar": "النهار",
+        "prompt": "Maak een korte zin met ‘de dag’ en zeg die hardop."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "de nacht",
+        "ar": "الليل",
+        "prompt": "Gebruik ‘de nacht’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "het uur",
+        "ar": "الساعة الزمنية",
+        "prompt": "Stel een eenvoudige vraag met ‘het uur’ en geef antwoord."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "de week",
+        "ar": "الأسبوع",
+        "prompt": "Vertaal de betekenis van ‘de week’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "de maand",
+        "ar": "الشهر",
+        "prompt": "Speel een kort rollenspel waarin je ‘de maand’ gebruikt."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "zijn",
+        "ar": "يكون",
+        "prompt": "Maak een korte zin met ‘zijn’ en zeg die hardop."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "hebben",
+        "ar": "يمتلك",
+        "prompt": "Gebruik ‘hebben’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "wonen",
+        "ar": "يسكن",
+        "prompt": "Stel een eenvoudige vraag met ‘wonen’ en geef antwoord."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "komen",
+        "ar": "يأتي",
+        "prompt": "Vertaal de betekenis van ‘komen’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "gaan",
+        "ar": "يذهب",
+        "prompt": "Speel een kort rollenspel waarin je ‘gaan’ gebruikt."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "eten",
+        "ar": "يأكل",
+        "prompt": "Maak een korte zin met ‘eten’ en zeg die hardop."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "drinken",
+        "ar": "يشرب",
+        "prompt": "Gebruik ‘drinken’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "lezen",
+        "ar": "يقرأ",
+        "prompt": "Stel een eenvoudige vraag met ‘lezen’ en geef antwoord."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "schrijven",
+        "ar": "يكتب",
+        "prompt": "Vertaal de betekenis van ‘schrijven’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "leren",
+        "ar": "يتعلم",
+        "prompt": "Speel een kort rollenspel waarin je ‘leren’ gebruikt."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "groot",
+        "ar": "كبير",
+        "prompt": "Maak een korte zin met ‘groot’ en zeg die hardop."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "klein",
+        "ar": "صغير",
+        "prompt": "Gebruik ‘klein’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "goed",
+        "ar": "جيد",
+        "prompt": "Stel een eenvoudige vraag met ‘goed’ en geef antwoord."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "slecht",
+        "ar": "سيئ",
+        "prompt": "Vertaal de betekenis van ‘slecht’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "oud",
+        "ar": "قديم أو كبير السن",
+        "prompt": "Speel een kort rollenspel waarin je ‘oud’ gebruikt."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "nieuw",
+        "ar": "جديد",
+        "prompt": "Maak een korte zin met ‘nieuw’ en zeg die hardop."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "warm",
+        "ar": "دافئ",
+        "prompt": "Gebruik ‘warm’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "koud",
+        "ar": "بارد",
+        "prompt": "Stel een eenvoudige vraag met ‘koud’ en geef antwoord."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "duur",
+        "ar": "غالي",
+        "prompt": "Vertaal de betekenis van ‘duur’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "goedkoop",
+        "ar": "رخيص",
+        "prompt": "Speel een kort rollenspel waarin je ‘goedkoop’ gebruikt."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "rood",
+        "ar": "أحمر",
+        "prompt": "Maak een korte zin met ‘rood’ en zeg die hardop."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "blauw",
+        "ar": "أزرق",
+        "prompt": "Gebruik ‘blauw’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "groen",
+        "ar": "أخضر",
+        "prompt": "Stel een eenvoudige vraag met ‘groen’ en geef antwoord."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "geel",
+        "ar": "أصفر",
+        "prompt": "Vertaal de betekenis van ‘geel’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "zwart",
+        "ar": "أسود",
+        "prompt": "Speel een kort rollenspel waarin je ‘zwart’ gebruikt."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "wit",
+        "ar": "أبيض",
+        "prompt": "Maak een korte zin met ‘wit’ en zeg die hardop."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "één",
+        "ar": "واحد",
+        "prompt": "Gebruik ‘één’ in een kort gesprekje van twee zinnen."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "twee",
+        "ar": "اثنان",
+        "prompt": "Stel een eenvoudige vraag met ‘twee’ en geef antwoord."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "drie",
+        "ar": "ثلاثة",
+        "prompt": "Vertaal de betekenis van ‘drie’ naar een eenvoudig voorbeeld uit je eigen leven."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "tien",
+        "ar": "عشرة",
+        "prompt": "Speel een kort rollenspel waarin je ‘tien’ gebruikt."
+      }
+    ]
+  },
+  "A2": {
+    "vocab": [
+      {
+        "es": "het vervoersbewijs",
+        "ar": "تذكرة المواصلات"
+      },
+      {
+        "es": "het paspoort",
+        "ar": "جواز السفر"
+      },
+      {
+        "es": "de koffer",
+        "ar": "حقيبة السفر"
+      },
+      {
+        "es": "de luchthaven",
+        "ar": "المطار"
+      },
+      {
+        "es": "het station",
+        "ar": "محطة القطار"
+      },
+      {
+        "es": "het perron",
+        "ar": "رصيف القطار"
+      },
+      {
+        "es": "het vertrek",
+        "ar": "المغادرة"
+      },
+      {
+        "es": "de aankomst",
+        "ar": "الوصول"
+      },
+      {
+        "es": "de vertraging",
+        "ar": "التأخير"
+      },
+      {
+        "es": "de accommodatie",
+        "ar": "مكان الإقامة"
+      },
+      {
+        "es": "de hoest",
+        "ar": "السعال"
+      },
+      {
+        "es": "de koorts",
+        "ar": "الحمى"
+      },
+      {
+        "es": "de verkoudheid",
+        "ar": "نزلة البرد"
+      },
+      {
+        "es": "de pijn",
+        "ar": "الألم"
+      },
+      {
+        "es": "het recept",
+        "ar": "الوصفة الطبية"
+      },
+      {
+        "es": "het onderzoek",
+        "ar": "الفحص أو البحث"
+      },
+      {
+        "es": "de tablet",
+        "ar": "القرص الدوائي"
+      },
+      {
+        "es": "het spreekuur",
+        "ar": "ساعات استقبال الطبيب"
+      },
+      {
+        "es": "de gezondheid",
+        "ar": "الصحة"
+      },
+      {
+        "es": "de verwonding",
+        "ar": "الإصابة"
+      },
+      {
+        "es": "het beroep",
+        "ar": "المهنة"
+      },
+      {
+        "es": "de sollicitatie",
+        "ar": "طلب التوظيف"
+      },
+      {
+        "es": "het cv",
+        "ar": "السيرة الذاتية"
+      },
+      {
+        "es": "het salaris",
+        "ar": "الراتب"
+      },
+      {
+        "es": "de werktijd",
+        "ar": "وقت العمل"
+      },
+      {
+        "es": "de collega",
+        "ar": "الزميل"
+      },
+      {
+        "es": "de vrouwelijke leidinggevende",
+        "ar": "المسؤولة المباشرة"
+      },
+      {
+        "es": "de pauze",
+        "ar": "الاستراحة"
+      },
+      {
+        "es": "de taak",
+        "ar": "المهمة"
+      },
+      {
+        "es": "de werkplek",
+        "ar": "مكان العمل"
+      },
+      {
+        "es": "de rekening",
+        "ar": "الفاتورة"
+      },
+      {
+        "es": "de korting",
+        "ar": "الخصم"
+      },
+      {
+        "es": "de maat",
+        "ar": "المقاس"
+      },
+      {
+        "es": "de kassa",
+        "ar": "صندوق الدفع"
+      },
+      {
+        "es": "de bon",
+        "ar": "الإيصال"
+      },
+      {
+        "es": "het contante geld",
+        "ar": "النقد"
+      },
+      {
+        "es": "de klantenkaart",
+        "ar": "بطاقة العميل"
+      },
+      {
+        "es": "ruilen",
+        "ar": "يستبدل سلعة"
+      },
+      {
+        "es": "passen",
+        "ar": "يجرب ملابس"
+      },
+      {
+        "es": "bestellen",
+        "ar": "يطلب"
+      },
+      {
+        "es": "het concert",
+        "ar": "الحفل الموسيقي"
+      },
+      {
+        "es": "de tentoonstelling",
+        "ar": "المعرض"
+      },
+      {
+        "es": "het museum",
+        "ar": "المتحف"
+      },
+      {
+        "es": "het toegangskaartje",
+        "ar": "تذكرة الدخول"
+      },
+      {
+        "es": "de uitnodiging",
+        "ar": "الدعوة"
+      },
+      {
+        "es": "het uitstapje",
+        "ar": "النزهة"
+      },
+      {
+        "es": "de vrije tijd",
+        "ar": "وقت الفراغ"
+      },
+      {
+        "es": "het zwembad",
+        "ar": "حمام السباحة"
+      },
+      {
+        "es": "de vereniging",
+        "ar": "النادي أو الجمعية"
+      },
+      {
+        "es": "het evenement",
+        "ar": "الفعالية"
+      },
+      {
+        "es": "de huur",
+        "ar": "الإيجار"
+      },
+      {
+        "es": "de verhuurder",
+        "ar": "المؤجر"
+      },
+      {
+        "es": "de verwarming",
+        "ar": "التدفئة"
+      },
+      {
+        "es": "de lift",
+        "ar": "المصعد"
+      },
+      {
+        "es": "het balkon",
+        "ar": "الشرفة"
+      },
+      {
+        "es": "de wasmachine",
+        "ar": "الغسالة"
+      },
+      {
+        "es": "de koelkast",
+        "ar": "الثلاجة"
+      },
+      {
+        "es": "de buurvrouw",
+        "ar": "الجارة"
+      },
+      {
+        "es": "de verhuizing",
+        "ar": "الانتقال للسكن"
+      },
+      {
+        "es": "de reparatie",
+        "ar": "الإصلاح"
+      },
+      {
+        "es": "de regen",
+        "ar": "المطر"
+      },
+      {
+        "es": "de sneeuw",
+        "ar": "الثلج"
+      },
+      {
+        "es": "de wind",
+        "ar": "الرياح"
+      },
+      {
+        "es": "de wolk",
+        "ar": "السحابة"
+      },
+      {
+        "es": "het onweer",
+        "ar": "العاصفة الرعدية"
+      },
+      {
+        "es": "de temperatuur",
+        "ar": "درجة الحرارة"
+      },
+      {
+        "es": "het bos",
+        "ar": "الغابة"
+      },
+      {
+        "es": "het meer",
+        "ar": "البحيرة"
+      },
+      {
+        "es": "de berg",
+        "ar": "الجبل"
+      },
+      {
+        "es": "de kust",
+        "ar": "الساحل"
+      },
+      {
+        "es": "het bericht",
+        "ar": "الرسالة"
+      },
+      {
+        "es": "het telefoongesprek",
+        "ar": "المكالمة"
+      },
+      {
+        "es": "het adres",
+        "ar": "العنوان"
+      },
+      {
+        "es": "de handtekening",
+        "ar": "التوقيع"
+      },
+      {
+        "es": "de e-mail",
+        "ar": "البريد الإلكتروني"
+      },
+      {
+        "es": "het nummer",
+        "ar": "الرقم"
+      },
+      {
+        "es": "afspreken",
+        "ar": "يتفق على موعد"
+      },
+      {
+        "es": "afzeggen",
+        "ar": "يلغي"
+      },
+      {
+        "es": "uitleggen",
+        "ar": "يشرح"
+      },
+      {
+        "es": "herhalen",
+        "ar": "يكرر"
+      },
+      {
+        "es": "opstaan",
+        "ar": "ينهض من النوم"
+      },
+      {
+        "es": "boodschappen doen",
+        "ar": "يتسوق"
+      },
+      {
+        "es": "opruimen",
+        "ar": "يرتب"
+      },
+      {
+        "es": "ophalen",
+        "ar": "يذهب لإحضار"
+      },
+      {
+        "es": "uitnodigen",
+        "ar": "يدعو"
+      },
+      {
+        "es": "meenemen",
+        "ar": "يحضر معه"
+      },
+      {
+        "es": "wandelen",
+        "ar": "يتمشى"
+      },
+      {
+        "es": "voorbereiden",
+        "ar": "يجهز"
+      },
+      {
+        "es": "vergeten",
+        "ar": "ينسى"
+      },
+      {
+        "es": "bezoeken",
+        "ar": "يزور"
+      },
+      {
+        "es": "comfortabel",
+        "ar": "مريح"
+      },
+      {
+        "es": "vriendelijk",
+        "ar": "ودود"
+      },
+      {
+        "es": "moe",
+        "ar": "متعب"
+      },
+      {
+        "es": "hongerig",
+        "ar": "جائع"
+      },
+      {
+        "es": "dorstig",
+        "ar": "عطشان"
+      },
+      {
+        "es": "op tijd",
+        "ar": "دقيق المواعيد"
+      },
+      {
+        "es": "luid",
+        "ar": "صاخب"
+      },
+      {
+        "es": "rustig",
+        "ar": "هادئ"
+      },
+      {
+        "es": "bezet",
+        "ar": "مشغول"
+      },
+      {
+        "es": "beschikbaar",
+        "ar": "متاح"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "السفر",
+        "cue": "het vervoersbewijs",
+        "ar": "تذكرة المواصلات",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het vervoersbewijs’ nodig hebt."
+      },
+      {
+        "topic": "السفر",
+        "cue": "het paspoort",
+        "ar": "جواز السفر",
+        "prompt": "Stel een vraag aan iemand met ‘het paspoort’ en reageer op het antwoord."
+      },
+      {
+        "topic": "السفر",
+        "cue": "de koffer",
+        "ar": "حقيبة السفر",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de koffer’."
+      },
+      {
+        "topic": "السفر",
+        "cue": "de luchthaven",
+        "ar": "المطار",
+        "prompt": "Bedenk een kort gesprek waarin ‘de luchthaven’ een rol speelt."
+      },
+      {
+        "topic": "السفر",
+        "cue": "het station",
+        "ar": "محطة القطار",
+        "prompt": "Leg met een voorbeeld uit wat ‘het station’ voor jou betekent."
+      },
+      {
+        "topic": "السفر",
+        "cue": "het perron",
+        "ar": "رصيف القطار",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het perron’ nodig hebt."
+      },
+      {
+        "topic": "السفر",
+        "cue": "het vertrek",
+        "ar": "المغادرة",
+        "prompt": "Stel een vraag aan iemand met ‘het vertrek’ en reageer op het antwoord."
+      },
+      {
+        "topic": "السفر",
+        "cue": "de aankomst",
+        "ar": "الوصول",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de aankomst’."
+      },
+      {
+        "topic": "السفر",
+        "cue": "de vertraging",
+        "ar": "التأخير",
+        "prompt": "Bedenk een kort gesprek waarin ‘de vertraging’ een rol speelt."
+      },
+      {
+        "topic": "السفر",
+        "cue": "de accommodatie",
+        "ar": "مكان الإقامة",
+        "prompt": "Leg met een voorbeeld uit wat ‘de accommodatie’ voor jou betekent."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "de hoest",
+        "ar": "السعال",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘de hoest’ nodig hebt."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "de koorts",
+        "ar": "الحمى",
+        "prompt": "Stel een vraag aan iemand met ‘de koorts’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "de verkoudheid",
+        "ar": "نزلة البرد",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de verkoudheid’."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "de pijn",
+        "ar": "الألم",
+        "prompt": "Bedenk een kort gesprek waarin ‘de pijn’ een rol speelt."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "het recept",
+        "ar": "الوصفة الطبية",
+        "prompt": "Leg met een voorbeeld uit wat ‘het recept’ voor jou betekent."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "het onderzoek",
+        "ar": "الفحص أو البحث",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het onderzoek’ nodig hebt."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "de tablet",
+        "ar": "القرص الدوائي",
+        "prompt": "Stel een vraag aan iemand met ‘de tablet’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "het spreekuur",
+        "ar": "ساعات استقبال الطبيب",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘het spreekuur’."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "de gezondheid",
+        "ar": "الصحة",
+        "prompt": "Bedenk een kort gesprek waarin ‘de gezondheid’ een rol speelt."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "de verwonding",
+        "ar": "الإصابة",
+        "prompt": "Leg met een voorbeeld uit wat ‘de verwonding’ voor jou betekent."
+      },
+      {
+        "topic": "العمل",
+        "cue": "het beroep",
+        "ar": "المهنة",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het beroep’ nodig hebt."
+      },
+      {
+        "topic": "العمل",
+        "cue": "de sollicitatie",
+        "ar": "طلب التوظيف",
+        "prompt": "Stel een vraag aan iemand met ‘de sollicitatie’ en reageer op het antwoord."
+      },
+      {
+        "topic": "العمل",
+        "cue": "het cv",
+        "ar": "السيرة الذاتية",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘het cv’."
+      },
+      {
+        "topic": "العمل",
+        "cue": "het salaris",
+        "ar": "الراتب",
+        "prompt": "Bedenk een kort gesprek waarin ‘het salaris’ een rol speelt."
+      },
+      {
+        "topic": "العمل",
+        "cue": "de werktijd",
+        "ar": "وقت العمل",
+        "prompt": "Leg met een voorbeeld uit wat ‘de werktijd’ voor jou betekent."
+      },
+      {
+        "topic": "العمل",
+        "cue": "de collega",
+        "ar": "الزميل",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘de collega’ nodig hebt."
+      },
+      {
+        "topic": "العمل",
+        "cue": "de vrouwelijke leidinggevende",
+        "ar": "المسؤولة المباشرة",
+        "prompt": "Stel een vraag aan iemand met ‘de vrouwelijke leidinggevende’ en reageer op het antwoord."
+      },
+      {
+        "topic": "العمل",
+        "cue": "de pauze",
+        "ar": "الاستراحة",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de pauze’."
+      },
+      {
+        "topic": "العمل",
+        "cue": "de taak",
+        "ar": "المهمة",
+        "prompt": "Bedenk een kort gesprek waarin ‘de taak’ een rol speelt."
+      },
+      {
+        "topic": "العمل",
+        "cue": "de werkplek",
+        "ar": "مكان العمل",
+        "prompt": "Leg met een voorbeeld uit wat ‘de werkplek’ voor jou betekent."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "de rekening",
+        "ar": "الفاتورة",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘de rekening’ nodig hebt."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "de korting",
+        "ar": "الخصم",
+        "prompt": "Stel een vraag aan iemand met ‘de korting’ en reageer op het antwoord."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "de maat",
+        "ar": "المقاس",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de maat’."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "de kassa",
+        "ar": "صندوق الدفع",
+        "prompt": "Bedenk een kort gesprek waarin ‘de kassa’ een rol speelt."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "de bon",
+        "ar": "الإيصال",
+        "prompt": "Leg met een voorbeeld uit wat ‘de bon’ voor jou betekent."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "het contante geld",
+        "ar": "النقد",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het contante geld’ nodig hebt."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "de klantenkaart",
+        "ar": "بطاقة العميل",
+        "prompt": "Stel een vraag aan iemand met ‘de klantenkaart’ en reageer op het antwoord."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "ruilen",
+        "ar": "يستبدل سلعة",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘ruilen’."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "passen",
+        "ar": "يجرب ملابس",
+        "prompt": "Bedenk een kort gesprek waarin ‘passen’ een rol speelt."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "bestellen",
+        "ar": "يطلب",
+        "prompt": "Leg met een voorbeeld uit wat ‘bestellen’ voor jou betekent."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "het concert",
+        "ar": "الحفل الموسيقي",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het concert’ nodig hebt."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "de tentoonstelling",
+        "ar": "المعرض",
+        "prompt": "Stel een vraag aan iemand met ‘de tentoonstelling’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "het museum",
+        "ar": "المتحف",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘het museum’."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "het toegangskaartje",
+        "ar": "تذكرة الدخول",
+        "prompt": "Bedenk een kort gesprek waarin ‘het toegangskaartje’ een rol speelt."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "de uitnodiging",
+        "ar": "الدعوة",
+        "prompt": "Leg met een voorbeeld uit wat ‘de uitnodiging’ voor jou betekent."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "het uitstapje",
+        "ar": "النزهة",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het uitstapje’ nodig hebt."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "de vrije tijd",
+        "ar": "وقت الفراغ",
+        "prompt": "Stel een vraag aan iemand met ‘de vrije tijd’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "het zwembad",
+        "ar": "حمام السباحة",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘het zwembad’."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "de vereniging",
+        "ar": "النادي أو الجمعية",
+        "prompt": "Bedenk een kort gesprek waarin ‘de vereniging’ een rol speelt."
+      },
+      {
+        "topic": "الترفيه",
+        "cue": "het evenement",
+        "ar": "الفعالية",
+        "prompt": "Leg met een voorbeeld uit wat ‘het evenement’ voor jou betekent."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de huur",
+        "ar": "الإيجار",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘de huur’ nodig hebt."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de verhuurder",
+        "ar": "المؤجر",
+        "prompt": "Stel een vraag aan iemand met ‘de verhuurder’ en reageer op het antwoord."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de verwarming",
+        "ar": "التدفئة",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de verwarming’."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de lift",
+        "ar": "المصعد",
+        "prompt": "Bedenk een kort gesprek waarin ‘de lift’ een rol speelt."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "het balkon",
+        "ar": "الشرفة",
+        "prompt": "Leg met een voorbeeld uit wat ‘het balkon’ voor jou betekent."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de wasmachine",
+        "ar": "الغسالة",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘de wasmachine’ nodig hebt."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de koelkast",
+        "ar": "الثلاجة",
+        "prompt": "Stel een vraag aan iemand met ‘de koelkast’ en reageer op het antwoord."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de buurvrouw",
+        "ar": "الجارة",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de buurvrouw’."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de verhuizing",
+        "ar": "الانتقال للسكن",
+        "prompt": "Bedenk een kort gesprek waarin ‘de verhuizing’ een rol speelt."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "de reparatie",
+        "ar": "الإصلاح",
+        "prompt": "Leg met een voorbeeld uit wat ‘de reparatie’ voor jou betekent."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "de regen",
+        "ar": "المطر",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘de regen’ nodig hebt."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "de sneeuw",
+        "ar": "الثلج",
+        "prompt": "Stel een vraag aan iemand met ‘de sneeuw’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "de wind",
+        "ar": "الرياح",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘de wind’."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "de wolk",
+        "ar": "السحابة",
+        "prompt": "Bedenk een kort gesprek waarin ‘de wolk’ een rol speelt."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "het onweer",
+        "ar": "العاصفة الرعدية",
+        "prompt": "Leg met een voorbeeld uit wat ‘het onweer’ voor jou betekent."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "de temperatuur",
+        "ar": "درجة الحرارة",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘de temperatuur’ nodig hebt."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "het bos",
+        "ar": "الغابة",
+        "prompt": "Stel een vraag aan iemand met ‘het bos’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "het meer",
+        "ar": "البحيرة",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘het meer’."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "de berg",
+        "ar": "الجبل",
+        "prompt": "Bedenk een kort gesprek waarin ‘de berg’ een rol speelt."
+      },
+      {
+        "topic": "الطقس والطبيعة",
+        "cue": "de kust",
+        "ar": "الساحل",
+        "prompt": "Leg met een voorbeeld uit wat ‘de kust’ voor jou betekent."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "het bericht",
+        "ar": "الرسالة",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het bericht’ nodig hebt."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "het telefoongesprek",
+        "ar": "المكالمة",
+        "prompt": "Stel een vraag aan iemand met ‘het telefoongesprek’ en reageer op het antwoord."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "het adres",
+        "ar": "العنوان",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘het adres’."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "de handtekening",
+        "ar": "التوقيع",
+        "prompt": "Bedenk een kort gesprek waarin ‘de handtekening’ een rol speelt."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "de e-mail",
+        "ar": "البريد الإلكتروني",
+        "prompt": "Leg met een voorbeeld uit wat ‘de e-mail’ voor jou betekent."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "het nummer",
+        "ar": "الرقم",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘het nummer’ nodig hebt."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "afspreken",
+        "ar": "يتفق على موعد",
+        "prompt": "Stel een vraag aan iemand met ‘afspreken’ en reageer op het antwoord."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "afzeggen",
+        "ar": "يلغي",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘afzeggen’."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "uitleggen",
+        "ar": "يشرح",
+        "prompt": "Bedenk een kort gesprek waarin ‘uitleggen’ een rol speelt."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "herhalen",
+        "ar": "يكرر",
+        "prompt": "Leg met een voorbeeld uit wat ‘herhalen’ voor jou betekent."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "opstaan",
+        "ar": "ينهض من النوم",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘opstaan’ nodig hebt."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "boodschappen doen",
+        "ar": "يتسوق",
+        "prompt": "Stel een vraag aan iemand met ‘boodschappen doen’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "opruimen",
+        "ar": "يرتب",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘opruimen’."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "ophalen",
+        "ar": "يذهب لإحضار",
+        "prompt": "Bedenk een kort gesprek waarin ‘ophalen’ een rol speelt."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "uitnodigen",
+        "ar": "يدعو",
+        "prompt": "Leg met een voorbeeld uit wat ‘uitnodigen’ voor jou betekent."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "meenemen",
+        "ar": "يحضر معه",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘meenemen’ nodig hebt."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "wandelen",
+        "ar": "يتمشى",
+        "prompt": "Stel een vraag aan iemand met ‘wandelen’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "voorbereiden",
+        "ar": "يجهز",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘voorbereiden’."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "vergeten",
+        "ar": "ينسى",
+        "prompt": "Bedenk een kort gesprek waarin ‘vergeten’ een rol speelt."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "bezoeken",
+        "ar": "يزور",
+        "prompt": "Leg met een voorbeeld uit wat ‘bezoeken’ voor jou betekent."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "comfortabel",
+        "ar": "مريح",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘comfortabel’ nodig hebt."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "vriendelijk",
+        "ar": "ودود",
+        "prompt": "Stel een vraag aan iemand met ‘vriendelijk’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "moe",
+        "ar": "متعب",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘moe’."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "hongerig",
+        "ar": "جائع",
+        "prompt": "Bedenk een kort gesprek waarin ‘hongerig’ een rol speelt."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "dorstig",
+        "ar": "عطشان",
+        "prompt": "Leg met een voorbeeld uit wat ‘dorstig’ voor jou betekent."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "op tijd",
+        "ar": "دقيق المواعيد",
+        "prompt": "Beschrijf een alledaagse situatie waarin je ‘op tijd’ nodig hebt."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "luid",
+        "ar": "صاخب",
+        "prompt": "Stel een vraag aan iemand met ‘luid’ en reageer op het antwoord."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "rustig",
+        "ar": "هادئ",
+        "prompt": "Vertel in drie zinnen iets over je plannen en gebruik ‘rustig’."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "bezet",
+        "ar": "مشغول",
+        "prompt": "Bedenk een kort gesprek waarin ‘bezet’ een rol speelt."
+      },
+      {
+        "topic": "الوصف",
+        "cue": "beschikbaar",
+        "ar": "متاح",
+        "prompt": "Leg met een voorbeeld uit wat ‘beschikbaar’ voor jou betekent."
+      }
+    ]
+  },
+  "B1": {
+    "vocab": [
+      {
+        "es": "de ervaring",
+        "ar": "التجربة المكتسبة"
+      },
+      {
+        "es": "de herinnering",
+        "ar": "الذكرى"
+      },
+      {
+        "es": "de belevenis",
+        "ar": "الحدث الذي عاشه الشخص"
+      },
+      {
+        "es": "de gewoonte",
+        "ar": "العادة"
+      },
+      {
+        "es": "de verandering",
+        "ar": "التغيير"
+      },
+      {
+        "es": "de uitdaging",
+        "ar": "التحدي"
+      },
+      {
+        "es": "het succes",
+        "ar": "النجاح"
+      },
+      {
+        "es": "de mislukking",
+        "ar": "الإخفاق"
+      },
+      {
+        "es": "de teleurstelling",
+        "ar": "خيبة الأمل"
+      },
+      {
+        "es": "de beslissing",
+        "ar": "القرار"
+      },
+      {
+        "es": "de beroepsopleiding",
+        "ar": "التدريب المهني"
+      },
+      {
+        "es": "de bijscholing",
+        "ar": "التدريب التكميلي"
+      },
+      {
+        "es": "de vaardigheid",
+        "ar": "القدرة"
+      },
+      {
+        "es": "de kennis",
+        "ar": "المعرفة"
+      },
+      {
+        "es": "de voorwaarde",
+        "ar": "الشرط المسبق"
+      },
+      {
+        "es": "de verantwoordelijkheid",
+        "ar": "المسؤولية"
+      },
+      {
+        "es": "de samenwerking",
+        "ar": "التعاون"
+      },
+      {
+        "es": "de prestatie",
+        "ar": "الأداء"
+      },
+      {
+        "es": "het sollicitatiegesprek",
+        "ar": "مقابلة العمل"
+      },
+      {
+        "es": "de opzegging",
+        "ar": "إنهاء العقد"
+      },
+      {
+        "es": "de vriendschap",
+        "ar": "الصداقة"
+      },
+      {
+        "es": "het vertrouwen",
+        "ar": "الثقة"
+      },
+      {
+        "es": "het misverstand",
+        "ar": "سوء الفهم"
+      },
+      {
+        "es": "de ruzie",
+        "ar": "الشجار"
+      },
+      {
+        "es": "de steun",
+        "ar": "الدعم"
+      },
+      {
+        "es": "het advies",
+        "ar": "النصيحة"
+      },
+      {
+        "es": "het compromis",
+        "ar": "الحل الوسط"
+      },
+      {
+        "es": "rekening houden met anderen",
+        "ar": "مراعاة الآخرين"
+      },
+      {
+        "es": "de relatie",
+        "ar": "العلاقة"
+      },
+      {
+        "es": "de gemeenschap",
+        "ar": "الجماعة"
+      },
+      {
+        "es": "de klacht",
+        "ar": "الشكوى"
+      },
+      {
+        "es": "de terugbetaling",
+        "ar": "رد المبلغ"
+      },
+      {
+        "es": "de levering",
+        "ar": "التوصيل"
+      },
+      {
+        "es": "de garantie",
+        "ar": "الضمان"
+      },
+      {
+        "es": "de verzekering",
+        "ar": "التأمين"
+      },
+      {
+        "es": "het contract",
+        "ar": "العقد"
+      },
+      {
+        "es": "de kosten",
+        "ar": "التكاليف"
+      },
+      {
+        "es": "de inschrijving",
+        "ar": "التسجيل"
+      },
+      {
+        "es": "de vergunning",
+        "ar": "الموافقة الرسمية"
+      },
+      {
+        "es": "de termijn",
+        "ar": "المهلة"
+      },
+      {
+        "es": "de bevolking",
+        "ar": "السكان"
+      },
+      {
+        "es": "de omgeving",
+        "ar": "المحيط"
+      },
+      {
+        "es": "de integratie",
+        "ar": "الاندماج"
+      },
+      {
+        "es": "de gelijkberechtiging",
+        "ar": "المساواة في الحقوق"
+      },
+      {
+        "es": "de armoede",
+        "ar": "الفقر"
+      },
+      {
+        "es": "de werkloosheid",
+        "ar": "البطالة"
+      },
+      {
+        "es": "de donatie",
+        "ar": "التبرع"
+      },
+      {
+        "es": "het vrijwilligerswerk",
+        "ar": "العمل التطوعي"
+      },
+      {
+        "es": "de traditie",
+        "ar": "التقليد"
+      },
+      {
+        "es": "de afkomst",
+        "ar": "الأصل"
+      },
+      {
+        "es": "het afval",
+        "ar": "النفايات"
+      },
+      {
+        "es": "het milieu",
+        "ar": "البيئة"
+      },
+      {
+        "es": "de vervuiling",
+        "ar": "التلوث"
+      },
+      {
+        "es": "de klimaatverandering",
+        "ar": "تغير المناخ"
+      },
+      {
+        "es": "de energie",
+        "ar": "الطاقة"
+      },
+      {
+        "es": "het verbruik",
+        "ar": "الاستهلاك"
+      },
+      {
+        "es": "de verpakking",
+        "ar": "التغليف"
+      },
+      {
+        "es": "het hergebruik",
+        "ar": "إعادة الاستخدام"
+      },
+      {
+        "es": "de natuurbescherming",
+        "ar": "حماية الطبيعة"
+      },
+      {
+        "es": "de voeding",
+        "ar": "التغذية"
+      },
+      {
+        "es": "het verslag",
+        "ar": "التقرير"
+      },
+      {
+        "es": "de krant",
+        "ar": "الصحيفة"
+      },
+      {
+        "es": "de reclame",
+        "ar": "الإعلان"
+      },
+      {
+        "es": "de bron",
+        "ar": "المصدر"
+      },
+      {
+        "es": "de mening",
+        "ar": "الرأي"
+      },
+      {
+        "es": "de enquête",
+        "ar": "الاستبيان"
+      },
+      {
+        "es": "de bijdrage",
+        "ar": "المساهمة أو المنشور"
+      },
+      {
+        "es": "de uitzending",
+        "ar": "البرنامج المذاع"
+      },
+      {
+        "es": "de kop",
+        "ar": "العنوان الرئيسي"
+      },
+      {
+        "es": "het grote publiek",
+        "ar": "الجمهور العام"
+      },
+      {
+        "es": "vergelijken",
+        "ar": "يقارن"
+      },
+      {
+        "es": "vermijden",
+        "ar": "يتجنب"
+      },
+      {
+        "es": "aanbevelen",
+        "ar": "يوصي"
+      },
+      {
+        "es": "motiveren",
+        "ar": "يبرر"
+      },
+      {
+        "es": "overtuigen",
+        "ar": "يقنع"
+      },
+      {
+        "es": "instemmen",
+        "ar": "يوافق"
+      },
+      {
+        "es": "afwijzen",
+        "ar": "يرفض"
+      },
+      {
+        "es": "beslissen",
+        "ar": "يقرر"
+      },
+      {
+        "es": "wennen",
+        "ar": "يعتاد"
+      },
+      {
+        "es": "klagen",
+        "ar": "يشتكي"
+      },
+      {
+        "es": "betrouwbaar",
+        "ar": "جدير بالثقة"
+      },
+      {
+        "es": "zelfstandig",
+        "ar": "مستقل"
+      },
+      {
+        "es": "verantwoordelijk",
+        "ar": "مسؤول"
+      },
+      {
+        "es": "geduldig",
+        "ar": "صبور"
+      },
+      {
+        "es": "teleurgesteld",
+        "ar": "محبط"
+      },
+      {
+        "es": "tevreden",
+        "ar": "راضٍ"
+      },
+      {
+        "es": "verrast",
+        "ar": "متفاجئ"
+      },
+      {
+        "es": "noodzakelijk",
+        "ar": "ضروري"
+      },
+      {
+        "es": "waarschijnlijk",
+        "ar": "محتمل"
+      },
+      {
+        "es": "verschillend",
+        "ar": "مختلف"
+      },
+      {
+        "es": "hoewel",
+        "ar": "رغم أن"
+      },
+      {
+        "es": "daarom",
+        "ar": "لذلك"
+      },
+      {
+        "es": "toch",
+        "ar": "مع ذلك"
+      },
+      {
+        "es": "terwijl",
+        "ar": "بينما"
+      },
+      {
+        "es": "zodra",
+        "ar": "بمجرد أن"
+      },
+      {
+        "es": "indien",
+        "ar": "في حال"
+      },
+      {
+        "es": "bovendien",
+        "ar": "بالإضافة إلى ذلك"
+      },
+      {
+        "es": "enerzijds",
+        "ar": "من جهة"
+      },
+      {
+        "es": "anderzijds",
+        "ar": "من جهة أخرى"
+      },
+      {
+        "es": "uiteindelijk",
+        "ar": "في النهاية"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التجارب",
+        "cue": "de ervaring",
+        "ar": "التجربة المكتسبة",
+        "prompt": "Vertel over een ervaring waarin ‘de ervaring’ een rol speelde."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de herinnering",
+        "ar": "الذكرى",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de herinnering’ van belang is."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de belevenis",
+        "ar": "الحدث الذي عاشه الشخص",
+        "prompt": "Leg uit wat ‘de belevenis’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de gewoonte",
+        "ar": "العادة",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de gewoonte’."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de verandering",
+        "ar": "التغيير",
+        "prompt": "Geef je mening over ‘de verandering’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de uitdaging",
+        "ar": "التحدي",
+        "prompt": "Vertel over een ervaring waarin ‘de uitdaging’ een rol speelde."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "het succes",
+        "ar": "النجاح",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘het succes’ van belang is."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de mislukking",
+        "ar": "الإخفاق",
+        "prompt": "Leg uit wat ‘de mislukking’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de teleurstelling",
+        "ar": "خيبة الأمل",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de teleurstelling’."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "de beslissing",
+        "ar": "القرار",
+        "prompt": "Geef je mening over ‘de beslissing’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de beroepsopleiding",
+        "ar": "التدريب المهني",
+        "prompt": "Vertel over een ervaring waarin ‘de beroepsopleiding’ een rol speelde."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de bijscholing",
+        "ar": "التدريب التكميلي",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de bijscholing’ van belang is."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de vaardigheid",
+        "ar": "القدرة",
+        "prompt": "Leg uit wat ‘de vaardigheid’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de kennis",
+        "ar": "المعرفة",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de kennis’."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de voorwaarde",
+        "ar": "الشرط المسبق",
+        "prompt": "Geef je mening over ‘de voorwaarde’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de verantwoordelijkheid",
+        "ar": "المسؤولية",
+        "prompt": "Vertel over een ervaring waarin ‘de verantwoordelijkheid’ een rol speelde."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de samenwerking",
+        "ar": "التعاون",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de samenwerking’ van belang is."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de prestatie",
+        "ar": "الأداء",
+        "prompt": "Leg uit wat ‘de prestatie’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "het sollicitatiegesprek",
+        "ar": "مقابلة العمل",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘het sollicitatiegesprek’."
+      },
+      {
+        "topic": "العمل والتعلم",
+        "cue": "de opzegging",
+        "ar": "إنهاء العقد",
+        "prompt": "Geef je mening over ‘de opzegging’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "de vriendschap",
+        "ar": "الصداقة",
+        "prompt": "Vertel over een ervaring waarin ‘de vriendschap’ een rol speelde."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "het vertrouwen",
+        "ar": "الثقة",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘het vertrouwen’ van belang is."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "het misverstand",
+        "ar": "سوء الفهم",
+        "prompt": "Leg uit wat ‘het misverstand’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "de ruzie",
+        "ar": "الشجار",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de ruzie’."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "de steun",
+        "ar": "الدعم",
+        "prompt": "Geef je mening over ‘de steun’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "het advies",
+        "ar": "النصيحة",
+        "prompt": "Vertel over een ervaring waarin ‘het advies’ een rol speelde."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "het compromis",
+        "ar": "الحل الوسط",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘het compromis’ van belang is."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "rekening houden met anderen",
+        "ar": "مراعاة الآخرين",
+        "prompt": "Leg uit wat ‘rekening houden met anderen’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "de relatie",
+        "ar": "العلاقة",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de relatie’."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "de gemeenschap",
+        "ar": "الجماعة",
+        "prompt": "Geef je mening over ‘de gemeenschap’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de klacht",
+        "ar": "الشكوى",
+        "prompt": "Vertel over een ervaring waarin ‘de klacht’ een rol speelde."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de terugbetaling",
+        "ar": "رد المبلغ",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de terugbetaling’ van belang is."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de levering",
+        "ar": "التوصيل",
+        "prompt": "Leg uit wat ‘de levering’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de garantie",
+        "ar": "الضمان",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de garantie’."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de verzekering",
+        "ar": "التأمين",
+        "prompt": "Geef je mening over ‘de verzekering’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "het contract",
+        "ar": "العقد",
+        "prompt": "Vertel over een ervaring waarin ‘het contract’ een rol speelde."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de kosten",
+        "ar": "التكاليف",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de kosten’ van belang is."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de inschrijving",
+        "ar": "التسجيل",
+        "prompt": "Leg uit wat ‘de inschrijving’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de vergunning",
+        "ar": "الموافقة الرسمية",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de vergunning’."
+      },
+      {
+        "topic": "الخدمات",
+        "cue": "de termijn",
+        "ar": "المهلة",
+        "prompt": "Geef je mening over ‘de termijn’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de bevolking",
+        "ar": "السكان",
+        "prompt": "Vertel over een ervaring waarin ‘de bevolking’ een rol speelde."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de omgeving",
+        "ar": "المحيط",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de omgeving’ van belang is."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de integratie",
+        "ar": "الاندماج",
+        "prompt": "Leg uit wat ‘de integratie’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de gelijkberechtiging",
+        "ar": "المساواة في الحقوق",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de gelijkberechtiging’."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de armoede",
+        "ar": "الفقر",
+        "prompt": "Geef je mening over ‘de armoede’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de werkloosheid",
+        "ar": "البطالة",
+        "prompt": "Vertel over een ervaring waarin ‘de werkloosheid’ een rol speelde."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de donatie",
+        "ar": "التبرع",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de donatie’ van belang is."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "het vrijwilligerswerk",
+        "ar": "العمل التطوعي",
+        "prompt": "Leg uit wat ‘het vrijwilligerswerk’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de traditie",
+        "ar": "التقليد",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de traditie’."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de afkomst",
+        "ar": "الأصل",
+        "prompt": "Geef je mening over ‘de afkomst’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "het afval",
+        "ar": "النفايات",
+        "prompt": "Vertel over een ervaring waarin ‘het afval’ een rol speelde."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "het milieu",
+        "ar": "البيئة",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘het milieu’ van belang is."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de vervuiling",
+        "ar": "التلوث",
+        "prompt": "Leg uit wat ‘de vervuiling’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de klimaatverandering",
+        "ar": "تغير المناخ",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de klimaatverandering’."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de energie",
+        "ar": "الطاقة",
+        "prompt": "Geef je mening over ‘de energie’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "het verbruik",
+        "ar": "الاستهلاك",
+        "prompt": "Vertel over een ervaring waarin ‘het verbruik’ een rol speelde."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de verpakking",
+        "ar": "التغليف",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de verpakking’ van belang is."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "het hergebruik",
+        "ar": "إعادة الاستخدام",
+        "prompt": "Leg uit wat ‘het hergebruik’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de natuurbescherming",
+        "ar": "حماية الطبيعة",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de natuurbescherming’."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de voeding",
+        "ar": "التغذية",
+        "prompt": "Geef je mening over ‘de voeding’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "het verslag",
+        "ar": "التقرير",
+        "prompt": "Vertel over een ervaring waarin ‘het verslag’ een rol speelde."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de krant",
+        "ar": "الصحيفة",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de krant’ van belang is."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de reclame",
+        "ar": "الإعلان",
+        "prompt": "Leg uit wat ‘de reclame’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de bron",
+        "ar": "المصدر",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de bron’."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de mening",
+        "ar": "الرأي",
+        "prompt": "Geef je mening over ‘de mening’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de enquête",
+        "ar": "الاستبيان",
+        "prompt": "Vertel over een ervaring waarin ‘de enquête’ een rol speelde."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de bijdrage",
+        "ar": "المساهمة أو المنشور",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘de bijdrage’ van belang is."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de uitzending",
+        "ar": "البرنامج المذاع",
+        "prompt": "Leg uit wat ‘de uitzending’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "de kop",
+        "ar": "العنوان الرئيسي",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘de kop’."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "het grote publiek",
+        "ar": "الجمهور العام",
+        "prompt": "Geef je mening over ‘het grote publiek’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "vergelijken",
+        "ar": "يقارن",
+        "prompt": "Vertel over een ervaring waarin ‘vergelijken’ een rol speelde."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "vermijden",
+        "ar": "يتجنب",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘vermijden’ van belang is."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "aanbevelen",
+        "ar": "يوصي",
+        "prompt": "Leg uit wat ‘aanbevelen’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "motiveren",
+        "ar": "يبرر",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘motiveren’."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "overtuigen",
+        "ar": "يقنع",
+        "prompt": "Geef je mening over ‘overtuigen’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "instemmen",
+        "ar": "يوافق",
+        "prompt": "Vertel over een ervaring waarin ‘instemmen’ een rol speelde."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "afwijzen",
+        "ar": "يرفض",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘afwijzen’ van belang is."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "beslissen",
+        "ar": "يقرر",
+        "prompt": "Leg uit wat ‘beslissen’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "wennen",
+        "ar": "يعتاد",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘wennen’."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "klagen",
+        "ar": "يشتكي",
+        "prompt": "Geef je mening over ‘klagen’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "betrouwbaar",
+        "ar": "جدير بالثقة",
+        "prompt": "Vertel over een ervaring waarin ‘betrouwbaar’ een rol speelde."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "zelfstandig",
+        "ar": "مستقل",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘zelfstandig’ van belang is."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "verantwoordelijk",
+        "ar": "مسؤول",
+        "prompt": "Leg uit wat ‘verantwoordelijk’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "geduldig",
+        "ar": "صبور",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘geduldig’."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "teleurgesteld",
+        "ar": "محبط",
+        "prompt": "Geef je mening over ‘teleurgesteld’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "tevreden",
+        "ar": "راضٍ",
+        "prompt": "Vertel over een ervaring waarin ‘tevreden’ een rol speelde."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "verrast",
+        "ar": "متفاجئ",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘verrast’ van belang is."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "noodzakelijk",
+        "ar": "ضروري",
+        "prompt": "Leg uit wat ‘noodzakelijk’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "waarschijnlijk",
+        "ar": "محتمل",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘waarschijnlijk’."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "verschillend",
+        "ar": "مختلف",
+        "prompt": "Geef je mening over ‘verschillend’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الربط",
+        "cue": "hoewel",
+        "ar": "رغم أن",
+        "prompt": "Vertel over een ervaring waarin ‘hoewel’ een rol speelde."
+      },
+      {
+        "topic": "الربط",
+        "cue": "daarom",
+        "ar": "لذلك",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘daarom’ van belang is."
+      },
+      {
+        "topic": "الربط",
+        "cue": "toch",
+        "ar": "مع ذلك",
+        "prompt": "Leg uit wat ‘toch’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الربط",
+        "cue": "terwijl",
+        "ar": "بينما",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘terwijl’."
+      },
+      {
+        "topic": "الربط",
+        "cue": "zodra",
+        "ar": "بمجرد أن",
+        "prompt": "Geef je mening over ‘zodra’ en onderbouw die met een reden."
+      },
+      {
+        "topic": "الربط",
+        "cue": "indien",
+        "ar": "في حال",
+        "prompt": "Vertel over een ervaring waarin ‘indien’ een rol speelde."
+      },
+      {
+        "topic": "الربط",
+        "cue": "bovendien",
+        "ar": "بالإضافة إلى ذلك",
+        "prompt": "Geef een vriend advies over een situatie waarin ‘bovendien’ van belang is."
+      },
+      {
+        "topic": "الربط",
+        "cue": "enerzijds",
+        "ar": "من جهة",
+        "prompt": "Leg uit wat ‘enerzijds’ betekent en geef een voorbeeld uit het dagelijks leven."
+      },
+      {
+        "topic": "الربط",
+        "cue": "anderzijds",
+        "ar": "من جهة أخرى",
+        "prompt": "Vertel hoe jij zou reageren op een probleem rond ‘anderzijds’."
+      },
+      {
+        "topic": "الربط",
+        "cue": "uiteindelijk",
+        "ar": "في النهاية",
+        "prompt": "Geef je mening over ‘uiteindelijk’ en onderbouw die met een reden."
+      }
+    ]
+  },
+  "B2": {
+    "vocab": [
+      {
+        "es": "het argument",
+        "ar": "الحجة"
+      },
+      {
+        "es": "het bezwaar",
+        "ar": "الاعتراض"
+      },
+      {
+        "es": "het tegenstandpunt",
+        "ar": "الموقف المضاد"
+      },
+      {
+        "es": "de conclusie",
+        "ar": "الاستنتاج"
+      },
+      {
+        "es": "de bewering",
+        "ar": "الادعاء"
+      },
+      {
+        "es": "het standpunt",
+        "ar": "وجهة النظر"
+      },
+      {
+        "es": "de onderbouwing",
+        "ar": "التعليل"
+      },
+      {
+        "es": "de tegenstrijdigheid",
+        "ar": "التناقض"
+      },
+      {
+        "es": "de instemming",
+        "ar": "الموافقة"
+      },
+      {
+        "es": "de overtuiging",
+        "ar": "القناعة"
+      },
+      {
+        "es": "de vraag",
+        "ar": "الطلب (اقتصادياً)"
+      },
+      {
+        "es": "het aanbod",
+        "ar": "العرض الاقتصادي"
+      },
+      {
+        "es": "de inflatie",
+        "ar": "التضخم"
+      },
+      {
+        "es": "de investering",
+        "ar": "الاستثمار"
+      },
+      {
+        "es": "de concurrentie",
+        "ar": "المنافسة"
+      },
+      {
+        "es": "de omzet",
+        "ar": "إيرادات المبيعات"
+      },
+      {
+        "es": "de winst",
+        "ar": "الربح"
+      },
+      {
+        "es": "het verlies",
+        "ar": "الخسارة"
+      },
+      {
+        "es": "de koopkracht",
+        "ar": "القوة الشرائية"
+      },
+      {
+        "es": "de financiering",
+        "ar": "التمويل"
+      },
+      {
+        "es": "de digitalisering",
+        "ar": "الرقمنة"
+      },
+      {
+        "es": "de gegevensbescherming",
+        "ar": "حماية البيانات"
+      },
+      {
+        "es": "de versleuteling",
+        "ar": "التشفير"
+      },
+      {
+        "es": "het algoritme",
+        "ar": "الخوارزمية"
+      },
+      {
+        "es": "de automatisering",
+        "ar": "الأتمتة"
+      },
+      {
+        "es": "de gegevensbeveiliging",
+        "ar": "أمن البيانات"
+      },
+      {
+        "es": "de innovatie",
+        "ar": "الابتكار"
+      },
+      {
+        "es": "de interface",
+        "ar": "الواجهة البينية"
+      },
+      {
+        "es": "de toepassing",
+        "ar": "التطبيق"
+      },
+      {
+        "es": "de gebruikersinterface",
+        "ar": "واجهة المستخدم"
+      },
+      {
+        "es": "de kansengelijkheid",
+        "ar": "تكافؤ الفرص"
+      },
+      {
+        "es": "het curriculum",
+        "ar": "المنهج الدراسي"
+      },
+      {
+        "es": "de leermethode",
+        "ar": "طريقة التعلم"
+      },
+      {
+        "es": "de beoordeling",
+        "ar": "التقييم"
+      },
+      {
+        "es": "de stimulering",
+        "ar": "الدعم التنموي"
+      },
+      {
+        "es": "het talent",
+        "ar": "الموهبة"
+      },
+      {
+        "es": "de examenvoorbereiding",
+        "ar": "الاستعداد للامتحان"
+      },
+      {
+        "es": "het hoger onderwijs",
+        "ar": "التعليم العالي"
+      },
+      {
+        "es": "het wetenschappelijk onderzoek",
+        "ar": "البحث العلمي"
+      },
+      {
+        "es": "de vakkennis",
+        "ar": "المعرفة التخصصية"
+      },
+      {
+        "es": "de duurzaamheid",
+        "ar": "الاستدامة"
+      },
+      {
+        "es": "de uitstoot",
+        "ar": "الانبعاثات"
+      },
+      {
+        "es": "de hulpbron",
+        "ar": "المورد"
+      },
+      {
+        "es": "de biodiversiteit",
+        "ar": "التنوع الحيوي"
+      },
+      {
+        "es": "de energietransitie",
+        "ar": "التحول في الطاقة"
+      },
+      {
+        "es": "de circulaire economie",
+        "ar": "الاقتصاد الدائري"
+      },
+      {
+        "es": "het waterverbruik",
+        "ar": "استهلاك الماء"
+      },
+      {
+        "es": "de CO₂-uitstoot",
+        "ar": "انبعاث ثاني أكسيد الكربون"
+      },
+      {
+        "es": "het natuurherstel",
+        "ar": "استعادة الطبيعة"
+      },
+      {
+        "es": "de droogte",
+        "ar": "الجفاف"
+      },
+      {
+        "es": "het bestuur",
+        "ar": "الإدارة"
+      },
+      {
+        "es": "de overheidsinstantie",
+        "ar": "الهيئة الحكومية"
+      },
+      {
+        "es": "de maatregel",
+        "ar": "الإجراء"
+      },
+      {
+        "es": "de regeling",
+        "ar": "التنظيم"
+      },
+      {
+        "es": "de aanvraag",
+        "ar": "الطلب الرسمي"
+      },
+      {
+        "es": "de verordening",
+        "ar": "اللائحة"
+      },
+      {
+        "es": "de verplichting",
+        "ar": "الالتزام"
+      },
+      {
+        "es": "de aansprakelijkheid",
+        "ar": "المسؤولية القانونية"
+      },
+      {
+        "es": "de onderhandeling",
+        "ar": "المفاوضات"
+      },
+      {
+        "es": "de overeenkomst",
+        "ar": "الاتفاق"
+      },
+      {
+        "es": "de berichtgeving",
+        "ar": "التغطية الإعلامية"
+      },
+      {
+        "es": "de geloofwaardigheid",
+        "ar": "المصداقية"
+      },
+      {
+        "es": "de vrijheid van meningsuiting",
+        "ar": "حرية التعبير"
+      },
+      {
+        "es": "de ongelijkheid",
+        "ar": "عدم المساواة"
+      },
+      {
+        "es": "de maatschappelijke participatie",
+        "ar": "المشاركة المجتمعية"
+      },
+      {
+        "es": "het maatschappelijk middenveld",
+        "ar": "المجتمع المدني"
+      },
+      {
+        "es": "de vooroordelen",
+        "ar": "الأحكام المسبقة"
+      },
+      {
+        "es": "de discriminatie",
+        "ar": "التمييز"
+      },
+      {
+        "es": "de diversiteit",
+        "ar": "التنوع"
+      },
+      {
+        "es": "de solidariteit",
+        "ar": "التضامن"
+      },
+      {
+        "es": "afwegen",
+        "ar": "يوازن بين الخيارات"
+      },
+      {
+        "es": "inschatten",
+        "ar": "يقدر"
+      },
+      {
+        "es": "aantonen",
+        "ar": "يثبت"
+      },
+      {
+        "es": "weerleggen",
+        "ar": "يدحض"
+      },
+      {
+        "es": "kritisch bevragen",
+        "ar": "يفحص نقدياً"
+      },
+      {
+        "es": "afdwingen",
+        "ar": "يفرض أو يحقق"
+      },
+      {
+        "es": "beperken",
+        "ar": "يقيد"
+      },
+      {
+        "es": "rekening houden met",
+        "ar": "يأخذ في الاعتبار"
+      },
+      {
+        "es": "verduidelijken",
+        "ar": "يوضح"
+      },
+      {
+        "es": "analyseren",
+        "ar": "يحلل النتائج"
+      },
+      {
+        "es": "navolgbaar",
+        "ar": "سهل التتبع والفهم"
+      },
+      {
+        "es": "omstreden",
+        "ar": "مثير للجدل"
+      },
+      {
+        "es": "evenwichtig",
+        "ar": "متوازن"
+      },
+      {
+        "es": "veelzeggend",
+        "ar": "ذو دلالة"
+      },
+      {
+        "es": "efficiënt",
+        "ar": "كفؤ"
+      },
+      {
+        "es": "duurzaam",
+        "ar": "مستدام"
+      },
+      {
+        "es": "aanzienlijk",
+        "ar": "ملحوظ"
+      },
+      {
+        "es": "onmisbaar",
+        "ar": "لا غنى عنه"
+      },
+      {
+        "es": "passend",
+        "ar": "ملائم"
+      },
+      {
+        "es": "transparant",
+        "ar": "شفاف"
+      },
+      {
+        "es": "in overweging nemen",
+        "ar": "يضع في الاعتبار"
+      },
+      {
+        "es": "ter beschikking staan",
+        "ar": "يكون متاحاً"
+      },
+      {
+        "es": "een rol spelen",
+        "ar": "يلعب دوراً"
+      },
+      {
+        "es": "ter discussie stellen",
+        "ar": "يشكك في"
+      },
+      {
+        "es": "daarentegen",
+        "ar": "على النقيض من ذلك"
+      },
+      {
+        "es": "op voorwaarde dat",
+        "ar": "بشرط"
+      },
+      {
+        "es": "op lange termijn",
+        "ar": "على المدى البعيد"
+      },
+      {
+        "es": "met het oog op",
+        "ar": "بالنظر إلى"
+      },
+      {
+        "es": "in het algemeen",
+        "ar": "بوجه عام"
+      },
+      {
+        "es": "naar mijn mening",
+        "ar": "من وجهة نظري"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "النقاش",
+        "cue": "het argument",
+        "ar": "الحجة",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘het argument’ centraal staat."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "het bezwaar",
+        "ar": "الاعتراض",
+        "prompt": "Formuleer een standpunt rond ‘het bezwaar’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "het tegenstandpunt",
+        "ar": "الموقف المضاد",
+        "prompt": "Bedenk een voorstel waarbij ‘het tegenstandpunt’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "de conclusie",
+        "ar": "الاستنتاج",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de conclusie’ relevant is."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "de bewering",
+        "ar": "الادعاء",
+        "prompt": "Geef een concreet voorbeeld van ‘de bewering’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "het standpunt",
+        "ar": "وجهة النظر",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘het standpunt’ centraal staat."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "de onderbouwing",
+        "ar": "التعليل",
+        "prompt": "Formuleer een standpunt rond ‘de onderbouwing’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "de tegenstrijdigheid",
+        "ar": "التناقض",
+        "prompt": "Bedenk een voorstel waarbij ‘de tegenstrijdigheid’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "de instemming",
+        "ar": "الموافقة",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de instemming’ relevant is."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "de overtuiging",
+        "ar": "القناعة",
+        "prompt": "Geef een concreet voorbeeld van ‘de overtuiging’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de vraag",
+        "ar": "الطلب (اقتصادياً)",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de vraag’ centraal staat."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "het aanbod",
+        "ar": "العرض الاقتصادي",
+        "prompt": "Formuleer een standpunt rond ‘het aanbod’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de inflatie",
+        "ar": "التضخم",
+        "prompt": "Bedenk een voorstel waarbij ‘de inflatie’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de investering",
+        "ar": "الاستثمار",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de investering’ relevant is."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de concurrentie",
+        "ar": "المنافسة",
+        "prompt": "Geef een concreet voorbeeld van ‘de concurrentie’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de omzet",
+        "ar": "إيرادات المبيعات",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de omzet’ centraal staat."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de winst",
+        "ar": "الربح",
+        "prompt": "Formuleer een standpunt rond ‘de winst’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "het verlies",
+        "ar": "الخسارة",
+        "prompt": "Bedenk een voorstel waarbij ‘het verlies’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de koopkracht",
+        "ar": "القوة الشرائية",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de koopkracht’ relevant is."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de financiering",
+        "ar": "التمويل",
+        "prompt": "Geef een concreet voorbeeld van ‘de financiering’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de digitalisering",
+        "ar": "الرقمنة",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de digitalisering’ centraal staat."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de gegevensbescherming",
+        "ar": "حماية البيانات",
+        "prompt": "Formuleer een standpunt rond ‘de gegevensbescherming’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de versleuteling",
+        "ar": "التشفير",
+        "prompt": "Bedenk een voorstel waarbij ‘de versleuteling’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "het algoritme",
+        "ar": "الخوارزمية",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘het algoritme’ relevant is."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de automatisering",
+        "ar": "الأتمتة",
+        "prompt": "Geef een concreet voorbeeld van ‘de automatisering’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de gegevensbeveiliging",
+        "ar": "أمن البيانات",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de gegevensbeveiliging’ centraal staat."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de innovatie",
+        "ar": "الابتكار",
+        "prompt": "Formuleer een standpunt rond ‘de innovatie’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de interface",
+        "ar": "الواجهة البينية",
+        "prompt": "Bedenk een voorstel waarbij ‘de interface’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de toepassing",
+        "ar": "التطبيق",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de toepassing’ relevant is."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "de gebruikersinterface",
+        "ar": "واجهة المستخدم",
+        "prompt": "Geef een concreet voorbeeld van ‘de gebruikersinterface’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "de kansengelijkheid",
+        "ar": "تكافؤ الفرص",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de kansengelijkheid’ centraal staat."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "het curriculum",
+        "ar": "المنهج الدراسي",
+        "prompt": "Formuleer een standpunt rond ‘het curriculum’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "de leermethode",
+        "ar": "طريقة التعلم",
+        "prompt": "Bedenk een voorstel waarbij ‘de leermethode’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "de beoordeling",
+        "ar": "التقييم",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de beoordeling’ relevant is."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "de stimulering",
+        "ar": "الدعم التنموي",
+        "prompt": "Geef een concreet voorbeeld van ‘de stimulering’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "het talent",
+        "ar": "الموهبة",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘het talent’ centraal staat."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "de examenvoorbereiding",
+        "ar": "الاستعداد للامتحان",
+        "prompt": "Formuleer een standpunt rond ‘de examenvoorbereiding’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "het hoger onderwijs",
+        "ar": "التعليم العالي",
+        "prompt": "Bedenk een voorstel waarbij ‘het hoger onderwijs’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "het wetenschappelijk onderzoek",
+        "ar": "البحث العلمي",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘het wetenschappelijk onderzoek’ relevant is."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "de vakkennis",
+        "ar": "المعرفة التخصصية",
+        "prompt": "Geef een concreet voorbeeld van ‘de vakkennis’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de duurzaamheid",
+        "ar": "الاستدامة",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de duurzaamheid’ centraal staat."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de uitstoot",
+        "ar": "الانبعاثات",
+        "prompt": "Formuleer een standpunt rond ‘de uitstoot’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de hulpbron",
+        "ar": "المورد",
+        "prompt": "Bedenk een voorstel waarbij ‘de hulpbron’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de biodiversiteit",
+        "ar": "التنوع الحيوي",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de biodiversiteit’ relevant is."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de energietransitie",
+        "ar": "التحول في الطاقة",
+        "prompt": "Geef een concreet voorbeeld van ‘de energietransitie’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de circulaire economie",
+        "ar": "الاقتصاد الدائري",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de circulaire economie’ centraal staat."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "het waterverbruik",
+        "ar": "استهلاك الماء",
+        "prompt": "Formuleer een standpunt rond ‘het waterverbruik’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de CO₂-uitstoot",
+        "ar": "انبعاث ثاني أكسيد الكربون",
+        "prompt": "Bedenk een voorstel waarbij ‘de CO₂-uitstoot’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "het natuurherstel",
+        "ar": "استعادة الطبيعة",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘het natuurherstel’ relevant is."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "de droogte",
+        "ar": "الجفاف",
+        "prompt": "Geef een concreet voorbeeld van ‘de droogte’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "het bestuur",
+        "ar": "الإدارة",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘het bestuur’ centraal staat."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de overheidsinstantie",
+        "ar": "الهيئة الحكومية",
+        "prompt": "Formuleer een standpunt rond ‘de overheidsinstantie’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de maatregel",
+        "ar": "الإجراء",
+        "prompt": "Bedenk een voorstel waarbij ‘de maatregel’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de regeling",
+        "ar": "التنظيم",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de regeling’ relevant is."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de aanvraag",
+        "ar": "الطلب الرسمي",
+        "prompt": "Geef een concreet voorbeeld van ‘de aanvraag’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de verordening",
+        "ar": "اللائحة",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de verordening’ centraal staat."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de verplichting",
+        "ar": "الالتزام",
+        "prompt": "Formuleer een standpunt rond ‘de verplichting’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de aansprakelijkheid",
+        "ar": "المسؤولية القانونية",
+        "prompt": "Bedenk een voorstel waarbij ‘de aansprakelijkheid’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de onderhandeling",
+        "ar": "المفاوضات",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de onderhandeling’ relevant is."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de overeenkomst",
+        "ar": "الاتفاق",
+        "prompt": "Geef een concreet voorbeeld van ‘de overeenkomst’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de berichtgeving",
+        "ar": "التغطية الإعلامية",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘de berichtgeving’ centraal staat."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de geloofwaardigheid",
+        "ar": "المصداقية",
+        "prompt": "Formuleer een standpunt rond ‘de geloofwaardigheid’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de vrijheid van meningsuiting",
+        "ar": "حرية التعبير",
+        "prompt": "Bedenk een voorstel waarbij ‘de vrijheid van meningsuiting’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de ongelijkheid",
+        "ar": "عدم المساواة",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de ongelijkheid’ relevant is."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de maatschappelijke participatie",
+        "ar": "المشاركة المجتمعية",
+        "prompt": "Geef een concreet voorbeeld van ‘de maatschappelijke participatie’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "het maatschappelijk middenveld",
+        "ar": "المجتمع المدني",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘het maatschappelijk middenveld’ centraal staat."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de vooroordelen",
+        "ar": "الأحكام المسبقة",
+        "prompt": "Formuleer een standpunt rond ‘de vooroordelen’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de discriminatie",
+        "ar": "التمييز",
+        "prompt": "Bedenk een voorstel waarbij ‘de discriminatie’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de diversiteit",
+        "ar": "التنوع",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘de diversiteit’ relevant is."
+      },
+      {
+        "topic": "المجتمع والإعلام",
+        "cue": "de solidariteit",
+        "ar": "التضامن",
+        "prompt": "Geef een concreet voorbeeld van ‘de solidariteit’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "afwegen",
+        "ar": "يوازن بين الخيارات",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘afwegen’ centraal staat."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "inschatten",
+        "ar": "يقدر",
+        "prompt": "Formuleer een standpunt rond ‘inschatten’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "aantonen",
+        "ar": "يثبت",
+        "prompt": "Bedenk een voorstel waarbij ‘aantonen’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "weerleggen",
+        "ar": "يدحض",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘weerleggen’ relevant is."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "kritisch bevragen",
+        "ar": "يفحص نقدياً",
+        "prompt": "Geef een concreet voorbeeld van ‘kritisch bevragen’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "afdwingen",
+        "ar": "يفرض أو يحقق",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘afdwingen’ centraal staat."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "beperken",
+        "ar": "يقيد",
+        "prompt": "Formuleer een standpunt rond ‘beperken’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "rekening houden met",
+        "ar": "يأخذ في الاعتبار",
+        "prompt": "Bedenk een voorstel waarbij ‘rekening houden met’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "verduidelijken",
+        "ar": "يوضح",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘verduidelijken’ relevant is."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "analyseren",
+        "ar": "يحلل النتائج",
+        "prompt": "Geef een concreet voorbeeld van ‘analyseren’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "navolgbaar",
+        "ar": "سهل التتبع والفهم",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘navolgbaar’ centraal staat."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "omstreden",
+        "ar": "مثير للجدل",
+        "prompt": "Formuleer een standpunt rond ‘omstreden’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "evenwichtig",
+        "ar": "متوازن",
+        "prompt": "Bedenk een voorstel waarbij ‘evenwichtig’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "veelzeggend",
+        "ar": "ذو دلالة",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘veelzeggend’ relevant is."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "efficiënt",
+        "ar": "كفؤ",
+        "prompt": "Geef een concreet voorbeeld van ‘efficiënt’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "duurzaam",
+        "ar": "مستدام",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘duurzaam’ centraal staat."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "aanzienlijk",
+        "ar": "ملحوظ",
+        "prompt": "Formuleer een standpunt rond ‘aanzienlijk’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "onmisbaar",
+        "ar": "لا غنى عنه",
+        "prompt": "Bedenk een voorstel waarbij ‘onmisbaar’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "passend",
+        "ar": "ملائم",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘passend’ relevant is."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "transparant",
+        "ar": "شفاف",
+        "prompt": "Geef een concreet voorbeeld van ‘transparant’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "in overweging nemen",
+        "ar": "يضع في الاعتبار",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘in overweging nemen’ centraal staat."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "ter beschikking staan",
+        "ar": "يكون متاحاً",
+        "prompt": "Formuleer een standpunt rond ‘ter beschikking staan’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "een rol spelen",
+        "ar": "يلعب دوراً",
+        "prompt": "Bedenk een voorstel waarbij ‘een rol spelen’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "ter discussie stellen",
+        "ar": "يشكك في",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘ter discussie stellen’ relevant is."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "daarentegen",
+        "ar": "على النقيض من ذلك",
+        "prompt": "Geef een concreet voorbeeld van ‘daarentegen’ en bespreek de gevolgen."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "op voorwaarde dat",
+        "ar": "بشرط",
+        "prompt": "Bespreek de voor- en nadelen van een situatie waarin ‘op voorwaarde dat’ centraal staat."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "op lange termijn",
+        "ar": "على المدى البعيد",
+        "prompt": "Formuleer een standpunt rond ‘op lange termijn’ en reageer op een mogelijk bezwaar."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "met het oog op",
+        "ar": "بالنظر إلى",
+        "prompt": "Bedenk een voorstel waarbij ‘met het oog op’ een rol speelt en verdedig het."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "in het algemeen",
+        "ar": "بوجه عام",
+        "prompt": "Vergelijk twee perspectieven op een kwestie waarin ‘in het algemeen’ relevant is."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "naar mijn mening",
+        "ar": "من وجهة نظري",
+        "prompt": "Geef een concreet voorbeeld van ‘naar mijn mening’ en bespreek de gevolgen."
+      }
+    ]
+  },
+  "C1": {
+    "vocab": [
+      {
+        "es": "de onderzoeksvraag",
+        "ar": "السؤال البحثي"
+      },
+      {
+        "es": "de hypothese",
+        "ar": "الفرضية"
+      },
+      {
+        "es": "de steekproef",
+        "ar": "العينة"
+      },
+      {
+        "es": "de dataverzameling",
+        "ar": "جمع البيانات"
+      },
+      {
+        "es": "de correlatie",
+        "ar": "الارتباط"
+      },
+      {
+        "es": "de causaliteit",
+        "ar": "السببية"
+      },
+      {
+        "es": "de validiteit",
+        "ar": "الصلاحية"
+      },
+      {
+        "es": "de betrouwbaarheid",
+        "ar": "الثبات أو الموثوقية"
+      },
+      {
+        "es": "de vertekening",
+        "ar": "التحيز المنهجي"
+      },
+      {
+        "es": "de representativiteit",
+        "ar": "التمثيل الإحصائي"
+      },
+      {
+        "es": "de wisselwerking",
+        "ar": "التأثير المتبادل"
+      },
+      {
+        "es": "de discrepantie",
+        "ar": "التباين"
+      },
+      {
+        "es": "de premisse",
+        "ar": "المقدمة المنطقية"
+      },
+      {
+        "es": "de implicatie",
+        "ar": "الأثر المترتب"
+      },
+      {
+        "es": "de differentiatie",
+        "ar": "التمييز الدقيق"
+      },
+      {
+        "es": "de plausibiliteit",
+        "ar": "المعقولية"
+      },
+      {
+        "es": "de ambivalentie",
+        "ar": "ازدواجية المشاعر"
+      },
+      {
+        "es": "de coherentie",
+        "ar": "الاتساق"
+      },
+      {
+        "es": "de reikwijdte",
+        "ar": "مدى الأثر"
+      },
+      {
+        "es": "de generalisatie",
+        "ar": "التعميم"
+      },
+      {
+        "es": "de verantwoordingsplicht",
+        "ar": "واجب المساءلة"
+      },
+      {
+        "es": "de bevoegdheid",
+        "ar": "الاختصاص"
+      },
+      {
+        "es": "de rechtsgrondslag",
+        "ar": "الأساس القانوني"
+      },
+      {
+        "es": "de toezichthouder",
+        "ar": "هيئة الرقابة"
+      },
+      {
+        "es": "de besluitvorming",
+        "ar": "عملية اتخاذ القرار"
+      },
+      {
+        "es": "de belangenverstrengeling",
+        "ar": "تعارض المصالح"
+      },
+      {
+        "es": "de proportionaliteit",
+        "ar": "التناسب"
+      },
+      {
+        "es": "de afdwingbaarheid",
+        "ar": "قابلية التنفيذ"
+      },
+      {
+        "es": "de rechtszekerheid",
+        "ar": "اليقين القانوني"
+      },
+      {
+        "es": "de uitzonderingsregeling",
+        "ar": "القاعدة الاستثنائية"
+      },
+      {
+        "es": "de waardecreatie",
+        "ar": "خلق القيمة"
+      },
+      {
+        "es": "de toeleveringsketen",
+        "ar": "سلسلة الإمداد"
+      },
+      {
+        "es": "het concurrentievermogen",
+        "ar": "القدرة التنافسية"
+      },
+      {
+        "es": "de liquiditeit",
+        "ar": "السيولة"
+      },
+      {
+        "es": "de rentabiliteit",
+        "ar": "الربحية"
+      },
+      {
+        "es": "de vermogensverdeling",
+        "ar": "توزيع الثروة"
+      },
+      {
+        "es": "de arbeidsparticipatiegraad",
+        "ar": "معدل المشاركة في سوق العمل"
+      },
+      {
+        "es": "het monetair beleid",
+        "ar": "السياسة النقدية"
+      },
+      {
+        "es": "de conjunctuur",
+        "ar": "الوضع الاقتصادي الدوري"
+      },
+      {
+        "es": "de begrotingsconsolidatie",
+        "ar": "ضبط الموازنة"
+      },
+      {
+        "es": "de vervreemding",
+        "ar": "الاغتراب"
+      },
+      {
+        "es": "de uitsluiting",
+        "ar": "الإقصاء"
+      },
+      {
+        "es": "de segregatie",
+        "ar": "الفصل المجتمعي"
+      },
+      {
+        "es": "de zelfbeschikking",
+        "ar": "تقرير المصير"
+      },
+      {
+        "es": "het gevoel van verbondenheid",
+        "ar": "الانتماء"
+      },
+      {
+        "es": "de stigmatisering",
+        "ar": "الوصم"
+      },
+      {
+        "es": "de mobiliteit",
+        "ar": "الحراك أو التنقل"
+      },
+      {
+        "es": "de demografische ontwikkeling",
+        "ar": "التطور الديموغرافي"
+      },
+      {
+        "es": "de basisvoorzieningen",
+        "ar": "توفير الخدمات الأساسية"
+      },
+      {
+        "es": "de sociale stijgingsmogelijkheden",
+        "ar": "فرص الصعود الاجتماعي"
+      },
+      {
+        "es": "de meerduidigheid",
+        "ar": "تعدد المعاني"
+      },
+      {
+        "es": "de connotatie",
+        "ar": "الدلالة الإيحائية"
+      },
+      {
+        "es": "de semantiek",
+        "ar": "علم الدلالة"
+      },
+      {
+        "es": "de pragmatiek",
+        "ar": "التداولية"
+      },
+      {
+        "es": "het taalregister",
+        "ar": "السجل اللغوي"
+      },
+      {
+        "es": "de uitdrukkingswijze",
+        "ar": "أسلوب التعبير"
+      },
+      {
+        "es": "de woordkeuze",
+        "ar": "اختيار الكلمات"
+      },
+      {
+        "es": "de toespeling",
+        "ar": "التلميح"
+      },
+      {
+        "es": "de retorische vraag",
+        "ar": "السؤال البلاغي"
+      },
+      {
+        "es": "het wederzijds begrip",
+        "ar": "التفاهم"
+      },
+      {
+        "es": "de prioritering",
+        "ar": "ترتيب الأولويات"
+      },
+      {
+        "es": "de afstemming",
+        "ar": "التنسيق أو التصويت"
+      },
+      {
+        "es": "de bemiddeling",
+        "ar": "الوساطة"
+      },
+      {
+        "es": "de escalatie",
+        "ar": "التصعيد"
+      },
+      {
+        "es": "de de-escalatie",
+        "ar": "خفض التصعيد"
+      },
+      {
+        "es": "de doelstelling",
+        "ar": "تحديد الهدف"
+      },
+      {
+        "es": "de implementatie",
+        "ar": "التنفيذ"
+      },
+      {
+        "es": "de haalbaarheid",
+        "ar": "الجدوى"
+      },
+      {
+        "es": "de risicobeoordeling",
+        "ar": "تقييم المخاطر"
+      },
+      {
+        "es": "de terugkoppeling",
+        "ar": "التغذية الراجعة"
+      },
+      {
+        "es": "relativeren",
+        "ar": "يضع في منظور نسبي"
+      },
+      {
+        "es": "preciseren",
+        "ar": "يحدد بدقة"
+      },
+      {
+        "es": "differentiëren",
+        "ar": "يميز بدقة"
+      },
+      {
+        "es": "illustreren",
+        "ar": "يوضح بمثال"
+      },
+      {
+        "es": "toegeven",
+        "ar": "يقر بشيء"
+      },
+      {
+        "es": "ontkrachten",
+        "ar": "يفند"
+      },
+      {
+        "es": "afleiden",
+        "ar": "يستنبط"
+      },
+      {
+        "es": "in context plaatsen",
+        "ar": "يضع في سياقه"
+      },
+      {
+        "es": "overbrengen",
+        "ar": "يتوسط أو ينقل"
+      },
+      {
+        "es": "impliceren",
+        "ar": "يستلزم ضمنياً"
+      },
+      {
+        "es": "steekhoudend",
+        "ar": "متين الحجة"
+      },
+      {
+        "es": "logisch sluitend",
+        "ar": "متسق منطقياً"
+      },
+      {
+        "es": "gefundeerd",
+        "ar": "مبني على أساس متين"
+      },
+      {
+        "es": "genuanceerd",
+        "ar": "مميز بين التفاصيل"
+      },
+      {
+        "es": "representatief",
+        "ar": "تمثيلي"
+      },
+      {
+        "es": "onbevooroordeeld",
+        "ar": "غير متحيز"
+      },
+      {
+        "es": "bindend",
+        "ar": "ملزم"
+      },
+      {
+        "es": "toereikend",
+        "ar": "كافٍ"
+      },
+      {
+        "es": "onontbeerlijk",
+        "ar": "لا يمكن الاستغناء عنه"
+      },
+      {
+        "es": "verstrekkend",
+        "ar": "بعيد الأثر"
+      },
+      {
+        "es": "voor zover",
+        "ar": "بقدر ما"
+      },
+      {
+        "es": "niet in de laatste plaats",
+        "ar": "ليس أقلها أهمية"
+      },
+      {
+        "es": "tegen deze achtergrond",
+        "ar": "على هذه الخلفية"
+      },
+      {
+        "es": "met inachtneming van",
+        "ar": "مع مراعاة"
+      },
+      {
+        "es": "van belang zijn",
+        "ar": "يكون ذا أهمية"
+      },
+      {
+        "es": "een bijdrage leveren",
+        "ar": "يسهم"
+      },
+      {
+        "es": "met elkaar in overeenstemming brengen",
+        "ar": "يوفق بين"
+      },
+      {
+        "es": "tot gevolg hebben",
+        "ar": "يترتب عليه"
+      },
+      {
+        "es": "ter overweging meegeven",
+        "ar": "يلفت النظر إلى"
+      },
+      {
+        "es": "het ligt voor de hand",
+        "ar": "من المرجح منطقياً"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البحث",
+        "cue": "de onderzoeksvraag",
+        "ar": "السؤال البحثي",
+        "prompt": "Licht ‘de onderzoeksvraag’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de hypothese",
+        "ar": "الفرضية",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de hypothese’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de steekproef",
+        "ar": "العينة",
+        "prompt": "Leg ‘de steekproef’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de dataverzameling",
+        "ar": "جمع البيانات",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de dataverzameling’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de correlatie",
+        "ar": "الارتباط",
+        "prompt": "Reageer op een kritische vraag over ‘de correlatie’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de causaliteit",
+        "ar": "السببية",
+        "prompt": "Licht ‘de causaliteit’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de validiteit",
+        "ar": "الصلاحية",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de validiteit’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de betrouwbaarheid",
+        "ar": "الثبات أو الموثوقية",
+        "prompt": "Leg ‘de betrouwbaarheid’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de vertekening",
+        "ar": "التحيز المنهجي",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de vertekening’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "البحث",
+        "cue": "de representativiteit",
+        "ar": "التمثيل الإحصائي",
+        "prompt": "Reageer op een kritische vraag over ‘de representativiteit’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de wisselwerking",
+        "ar": "التأثير المتبادل",
+        "prompt": "Licht ‘de wisselwerking’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de discrepantie",
+        "ar": "التباين",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de discrepantie’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de premisse",
+        "ar": "المقدمة المنطقية",
+        "prompt": "Leg ‘de premisse’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de implicatie",
+        "ar": "الأثر المترتب",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de implicatie’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de differentiatie",
+        "ar": "التمييز الدقيق",
+        "prompt": "Reageer op een kritische vraag over ‘de differentiatie’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de plausibiliteit",
+        "ar": "المعقولية",
+        "prompt": "Licht ‘de plausibiliteit’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de ambivalentie",
+        "ar": "ازدواجية المشاعر",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de ambivalentie’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de coherentie",
+        "ar": "الاتساق",
+        "prompt": "Leg ‘de coherentie’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de reikwijdte",
+        "ar": "مدى الأثر",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de reikwijdte’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "de generalisatie",
+        "ar": "التعميم",
+        "prompt": "Reageer op een kritische vraag over ‘de generalisatie’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de verantwoordingsplicht",
+        "ar": "واجب المساءلة",
+        "prompt": "Licht ‘de verantwoordingsplicht’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de bevoegdheid",
+        "ar": "الاختصاص",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de bevoegdheid’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de rechtsgrondslag",
+        "ar": "الأساس القانوني",
+        "prompt": "Leg ‘de rechtsgrondslag’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de toezichthouder",
+        "ar": "هيئة الرقابة",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de toezichthouder’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de besluitvorming",
+        "ar": "عملية اتخاذ القرار",
+        "prompt": "Reageer op een kritische vraag over ‘de besluitvorming’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de belangenverstrengeling",
+        "ar": "تعارض المصالح",
+        "prompt": "Licht ‘de belangenverstrengeling’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de proportionaliteit",
+        "ar": "التناسب",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de proportionaliteit’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de afdwingbaarheid",
+        "ar": "قابلية التنفيذ",
+        "prompt": "Leg ‘de afdwingbaarheid’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de rechtszekerheid",
+        "ar": "اليقين القانوني",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de rechtszekerheid’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "de uitzonderingsregeling",
+        "ar": "القاعدة الاستثنائية",
+        "prompt": "Reageer op een kritische vraag over ‘de uitzonderingsregeling’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de waardecreatie",
+        "ar": "خلق القيمة",
+        "prompt": "Licht ‘de waardecreatie’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de toeleveringsketen",
+        "ar": "سلسلة الإمداد",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de toeleveringsketen’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "het concurrentievermogen",
+        "ar": "القدرة التنافسية",
+        "prompt": "Leg ‘het concurrentievermogen’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de liquiditeit",
+        "ar": "السيولة",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de liquiditeit’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de rentabiliteit",
+        "ar": "الربحية",
+        "prompt": "Reageer op een kritische vraag over ‘de rentabiliteit’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de vermogensverdeling",
+        "ar": "توزيع الثروة",
+        "prompt": "Licht ‘de vermogensverdeling’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de arbeidsparticipatiegraad",
+        "ar": "معدل المشاركة في سوق العمل",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de arbeidsparticipatiegraad’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "het monetair beleid",
+        "ar": "السياسة النقدية",
+        "prompt": "Leg ‘het monetair beleid’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de conjunctuur",
+        "ar": "الوضع الاقتصادي الدوري",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de conjunctuur’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "de begrotingsconsolidatie",
+        "ar": "ضبط الموازنة",
+        "prompt": "Reageer op een kritische vraag over ‘de begrotingsconsolidatie’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de vervreemding",
+        "ar": "الاغتراب",
+        "prompt": "Licht ‘de vervreemding’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de uitsluiting",
+        "ar": "الإقصاء",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de uitsluiting’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de segregatie",
+        "ar": "الفصل المجتمعي",
+        "prompt": "Leg ‘de segregatie’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de zelfbeschikking",
+        "ar": "تقرير المصير",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de zelfbeschikking’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "het gevoel van verbondenheid",
+        "ar": "الانتماء",
+        "prompt": "Reageer op een kritische vraag over ‘het gevoel van verbondenheid’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de stigmatisering",
+        "ar": "الوصم",
+        "prompt": "Licht ‘de stigmatisering’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de mobiliteit",
+        "ar": "الحراك أو التنقل",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de mobiliteit’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de demografische ontwikkeling",
+        "ar": "التطور الديموغرافي",
+        "prompt": "Leg ‘de demografische ontwikkeling’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de basisvoorzieningen",
+        "ar": "توفير الخدمات الأساسية",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de basisvoorzieningen’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "de sociale stijgingsmogelijkheden",
+        "ar": "فرص الصعود الاجتماعي",
+        "prompt": "Reageer op een kritische vraag over ‘de sociale stijgingsmogelijkheden’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de meerduidigheid",
+        "ar": "تعدد المعاني",
+        "prompt": "Licht ‘de meerduidigheid’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de connotatie",
+        "ar": "الدلالة الإيحائية",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de connotatie’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de semantiek",
+        "ar": "علم الدلالة",
+        "prompt": "Leg ‘de semantiek’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de pragmatiek",
+        "ar": "التداولية",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de pragmatiek’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "het taalregister",
+        "ar": "السجل اللغوي",
+        "prompt": "Reageer op een kritische vraag over ‘het taalregister’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de uitdrukkingswijze",
+        "ar": "أسلوب التعبير",
+        "prompt": "Licht ‘de uitdrukkingswijze’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de woordkeuze",
+        "ar": "اختيار الكلمات",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de woordkeuze’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de toespeling",
+        "ar": "التلميح",
+        "prompt": "Leg ‘de toespeling’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "de retorische vraag",
+        "ar": "السؤال البلاغي",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de retorische vraag’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "اللغة",
+        "cue": "het wederzijds begrip",
+        "ar": "التفاهم",
+        "prompt": "Reageer op een kritische vraag over ‘het wederzijds begrip’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de prioritering",
+        "ar": "ترتيب الأولويات",
+        "prompt": "Licht ‘de prioritering’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de afstemming",
+        "ar": "التنسيق أو التصويت",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de afstemming’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de bemiddeling",
+        "ar": "الوساطة",
+        "prompt": "Leg ‘de bemiddeling’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de escalatie",
+        "ar": "التصعيد",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de escalatie’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de de-escalatie",
+        "ar": "خفض التصعيد",
+        "prompt": "Reageer op een kritische vraag over ‘de de-escalatie’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de doelstelling",
+        "ar": "تحديد الهدف",
+        "prompt": "Licht ‘de doelstelling’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de implementatie",
+        "ar": "التنفيذ",
+        "prompt": "Bespreek een complexe kwestie waarin ‘de implementatie’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de haalbaarheid",
+        "ar": "الجدوى",
+        "prompt": "Leg ‘de haalbaarheid’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de risicobeoordeling",
+        "ar": "تقييم المخاطر",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘de risicobeoordeling’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "de terugkoppeling",
+        "ar": "التغذية الراجعة",
+        "prompt": "Reageer op een kritische vraag over ‘de terugkoppeling’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "relativeren",
+        "ar": "يضع في منظور نسبي",
+        "prompt": "Licht ‘relativeren’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "preciseren",
+        "ar": "يحدد بدقة",
+        "prompt": "Bespreek een complexe kwestie waarin ‘preciseren’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "differentiëren",
+        "ar": "يميز بدقة",
+        "prompt": "Leg ‘differentiëren’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "illustreren",
+        "ar": "يوضح بمثال",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘illustreren’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "toegeven",
+        "ar": "يقر بشيء",
+        "prompt": "Reageer op een kritische vraag over ‘toegeven’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "ontkrachten",
+        "ar": "يفند",
+        "prompt": "Licht ‘ontkrachten’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "afleiden",
+        "ar": "يستنبط",
+        "prompt": "Bespreek een complexe kwestie waarin ‘afleiden’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "in context plaatsen",
+        "ar": "يضع في سياقه",
+        "prompt": "Leg ‘in context plaatsen’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "overbrengen",
+        "ar": "يتوسط أو ينقل",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘overbrengen’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "impliceren",
+        "ar": "يستلزم ضمنياً",
+        "prompt": "Reageer op een kritische vraag over ‘impliceren’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "steekhoudend",
+        "ar": "متين الحجة",
+        "prompt": "Licht ‘steekhoudend’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "logisch sluitend",
+        "ar": "متسق منطقياً",
+        "prompt": "Bespreek een complexe kwestie waarin ‘logisch sluitend’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "gefundeerd",
+        "ar": "مبني على أساس متين",
+        "prompt": "Leg ‘gefundeerd’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "genuanceerd",
+        "ar": "مميز بين التفاصيل",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘genuanceerd’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "representatief",
+        "ar": "تمثيلي",
+        "prompt": "Reageer op een kritische vraag over ‘representatief’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "onbevooroordeeld",
+        "ar": "غير متحيز",
+        "prompt": "Licht ‘onbevooroordeeld’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "bindend",
+        "ar": "ملزم",
+        "prompt": "Bespreek een complexe kwestie waarin ‘bindend’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "toereikend",
+        "ar": "كافٍ",
+        "prompt": "Leg ‘toereikend’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "onontbeerlijk",
+        "ar": "لا يمكن الاستغناء عنه",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘onontbeerlijk’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "verstrekkend",
+        "ar": "بعيد الأثر",
+        "prompt": "Reageer op een kritische vraag over ‘verstrekkend’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "voor zover",
+        "ar": "بقدر ما",
+        "prompt": "Licht ‘voor zover’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "niet in de laatste plaats",
+        "ar": "ليس أقلها أهمية",
+        "prompt": "Bespreek een complexe kwestie waarin ‘niet in de laatste plaats’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "tegen deze achtergrond",
+        "ar": "على هذه الخلفية",
+        "prompt": "Leg ‘tegen deze achtergrond’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "met inachtneming van",
+        "ar": "مع مراعاة",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘met inachtneming van’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "van belang zijn",
+        "ar": "يكون ذا أهمية",
+        "prompt": "Reageer op een kritische vraag over ‘van belang zijn’ met een concreet voorbeeld."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "een bijdrage leveren",
+        "ar": "يسهم",
+        "prompt": "Licht ‘een bijdrage leveren’ toe in een professioneel gesprek en maak een relevant voorbehoud."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "met elkaar in overeenstemming brengen",
+        "ar": "يوفق بين",
+        "prompt": "Bespreek een complexe kwestie waarin ‘met elkaar in overeenstemming brengen’ een rol speelt en nuanceer je conclusie."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "tot gevolg hebben",
+        "ar": "يترتب عليه",
+        "prompt": "Leg ‘tot gevolg hebben’ aan een niet-specialist uit zonder belangrijke details weg te laten."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "ter overweging meegeven",
+        "ar": "يلفت النظر إلى",
+        "prompt": "Formuleer een onderbouwd standpunt waarin ‘ter overweging meegeven’ relevant is en bespreek de beperkingen."
+      },
+      {
+        "topic": "التعبيرات",
+        "cue": "het ligt voor de hand",
+        "ar": "من المرجح منطقياً",
+        "prompt": "Reageer op een kritische vraag over ‘het ligt voor de hand’ met een concreet voorbeeld."
+      }
+    ]
+  },
+  "C2": {
+    "vocab": [
+      {
+        "es": "de antifrase",
+        "ar": "التعبير بعكس المقصود"
+      },
+      {
+        "es": "het eufemisme",
+        "ar": "التلطيف اللفظي"
+      },
+      {
+        "es": "de metonymie",
+        "ar": "المجاز المرسل"
+      },
+      {
+        "es": "de synecdoche",
+        "ar": "المجاز بعلاقة الجزء والكل"
+      },
+      {
+        "es": "de hyperbool",
+        "ar": "المبالغة"
+      },
+      {
+        "es": "de litotes",
+        "ar": "التعبير بالتقليل أو نفي الضد"
+      },
+      {
+        "es": "de allegorie",
+        "ar": "التمثيل الرمزي"
+      },
+      {
+        "es": "de paradox",
+        "ar": "المفارقة"
+      },
+      {
+        "es": "de ironie",
+        "ar": "السخرية غير المباشرة"
+      },
+      {
+        "es": "het sarcasme",
+        "ar": "التهكم اللاذع"
+      },
+      {
+        "es": "de nuancering",
+        "ar": "إبراز الفروق الدقيقة"
+      },
+      {
+        "es": "de gelaagdheid",
+        "ar": "تعدد الطبقات"
+      },
+      {
+        "es": "de dubbelzinnigheid",
+        "ar": "ازدواج المعنى"
+      },
+      {
+        "es": "het understatement",
+        "ar": "التهوين"
+      },
+      {
+        "es": "de pointe",
+        "ar": "القفلة الطريفة أو المغزى"
+      },
+      {
+        "es": "de stijltrant",
+        "ar": "الطابع الأسلوبي"
+      },
+      {
+        "es": "het stijlniveau",
+        "ar": "المستوى الأسلوبي"
+      },
+      {
+        "es": "de uitdrukking",
+        "ar": "التعبير الاصطلاحي"
+      },
+      {
+        "es": "de omschrijving",
+        "ar": "التعبير غير المباشر"
+      },
+      {
+        "es": "de zinspeling",
+        "ar": "الإشارة الضمنية"
+      },
+      {
+        "es": "de epistemologie",
+        "ar": "نظرية المعرفة"
+      },
+      {
+        "es": "de ontologie",
+        "ar": "علم الوجود"
+      },
+      {
+        "es": "het determinisme",
+        "ar": "الحتمية"
+      },
+      {
+        "es": "de contingentie",
+        "ar": "عدم الضرورة وإمكان الاختلاف"
+      },
+      {
+        "es": "de dialectiek",
+        "ar": "الجدل الفلسفي"
+      },
+      {
+        "es": "de hermeneutiek",
+        "ar": "علم التأويل"
+      },
+      {
+        "es": "de aporie",
+        "ar": "المعضلة التي يصعب حلها"
+      },
+      {
+        "es": "de transcendentie",
+        "ar": "التجاوز"
+      },
+      {
+        "es": "de immanentie",
+        "ar": "المحايثة"
+      },
+      {
+        "es": "de doelrationaliteit",
+        "ar": "العقلانية الغائية"
+      },
+      {
+        "es": "de cirkelredenering",
+        "ar": "الاستدلال الدائري"
+      },
+      {
+        "es": "de drogreden",
+        "ar": "الاستدلال المغلوط"
+      },
+      {
+        "es": "de schijncorrelatie",
+        "ar": "الارتباط الظاهري"
+      },
+      {
+        "es": "het interpretatiemonopolie",
+        "ar": "سلطة فرض التأويل"
+      },
+      {
+        "es": "de instrumentalisering",
+        "ar": "التوظيف لأغراض خاصة"
+      },
+      {
+        "es": "de duiding",
+        "ar": "التأويل"
+      },
+      {
+        "es": "de contextualisering",
+        "ar": "وضع الشيء في سياقه"
+      },
+      {
+        "es": "de versimpeling",
+        "ar": "التبسيط المخل أو الاختزال"
+      },
+      {
+        "es": "de toe-eigening",
+        "ar": "الاستحواذ أو التوظيف"
+      },
+      {
+        "es": "de zelfreferentie",
+        "ar": "الإحالة إلى الذات"
+      },
+      {
+        "es": "de discretionaire beslissing",
+        "ar": "القرار التقديري"
+      },
+      {
+        "es": "de normenbotsing",
+        "ar": "تعارض القواعد"
+      },
+      {
+        "es": "de wetsinterpretatie",
+        "ar": "تفسير القانون"
+      },
+      {
+        "es": "de grondwettigheid",
+        "ar": "الدستورية"
+      },
+      {
+        "es": "de machtenscheiding",
+        "ar": "الفصل بين السلطات"
+      },
+      {
+        "es": "de subsidiariteit",
+        "ar": "مبدأ التفريع"
+      },
+      {
+        "es": "de legitimering",
+        "ar": "إضفاء الشرعية"
+      },
+      {
+        "es": "de onverenigbaarheid",
+        "ar": "عدم التوافق"
+      },
+      {
+        "es": "de willekeur",
+        "ar": "التعسف"
+      },
+      {
+        "es": "de rechtsgevolgen",
+        "ar": "الآثار القانونية"
+      },
+      {
+        "es": "het vertelperspectief",
+        "ar": "منظور السرد"
+      },
+      {
+        "es": "de karaktertekening",
+        "ar": "رسم الشخصيات"
+      },
+      {
+        "es": "de intertekstualiteit",
+        "ar": "التناص"
+      },
+      {
+        "es": "het leidmotief",
+        "ar": "الموتيف المتكرر"
+      },
+      {
+        "es": "het vervreemdingseffect",
+        "ar": "التغريب الفني"
+      },
+      {
+        "es": "de catharsis",
+        "ar": "التطهير الوجداني"
+      },
+      {
+        "es": "de receptie",
+        "ar": "التلقي"
+      },
+      {
+        "es": "de fictionaliteit",
+        "ar": "الطابع التخييلي"
+      },
+      {
+        "es": "de meerstemmigheid",
+        "ar": "تعدد الأصوات"
+      },
+      {
+        "es": "de beeldspraak",
+        "ar": "اللغة التصويرية"
+      },
+      {
+        "es": "suggereren",
+        "ar": "يوحي"
+      },
+      {
+        "es": "subsumeren",
+        "ar": "يدرج تحت قاعدة عامة"
+      },
+      {
+        "es": "extrapoleren",
+        "ar": "يستقرئ خارج نطاق البيانات"
+      },
+      {
+        "es": "postuleren",
+        "ar": "يفترض كمبدأ"
+      },
+      {
+        "es": "doorkruisen",
+        "ar": "يعرقل أو يحبط"
+      },
+      {
+        "es": "bestendigen",
+        "ar": "يديم"
+      },
+      {
+        "es": "ontkennen",
+        "ar": "ينفي"
+      },
+      {
+        "es": "herzien",
+        "ar": "يراجع ويعدل"
+      },
+      {
+        "es": "reconstrueren",
+        "ar": "يعيد بناء"
+      },
+      {
+        "es": "deconstrueren",
+        "ar": "يفكك البنية نقدياً"
+      },
+      {
+        "es": "scherp onderscheidend",
+        "ar": "دقيق التمييز"
+      },
+      {
+        "es": "subtiel",
+        "ar": "دقيق وخفي"
+      },
+      {
+        "es": "latent",
+        "ar": "كامن"
+      },
+      {
+        "es": "manifest",
+        "ar": "ظاهر"
+      },
+      {
+        "es": "obsoleet",
+        "ar": "متقادم"
+      },
+      {
+        "es": "gedecideerd",
+        "ar": "حازم وصريح"
+      },
+      {
+        "es": "stringent",
+        "ar": "محكم التسلسل المنطقي"
+      },
+      {
+        "es": "paradigmatisch",
+        "ar": "نموذجي لنمط فكري"
+      },
+      {
+        "es": "precair",
+        "ar": "هش أو غير مستقر"
+      },
+      {
+        "es": "apodictisch",
+        "ar": "جازم لا يقبل النقاش"
+      },
+      {
+        "es": "de spijker op zijn kop slaan",
+        "ar": "يصيب كبد الحقيقة"
+      },
+      {
+        "es": "om de hete brij heen draaien",
+        "ar": "يلف ويدور"
+      },
+      {
+        "es": "iets op de lange baan schuiven",
+        "ar": "يؤجل الأمر باستمرار"
+      },
+      {
+        "es": "olie op het vuur gooien",
+        "ar": "يزيد الخلاف اشتعالاً"
+      },
+      {
+        "es": "tussen de regels door lezen",
+        "ar": "يقرأ ما بين السطور"
+      },
+      {
+        "es": "door de bomen het bos niet meer zien",
+        "ar": "يغفل الصورة الكبرى بسبب التفاصيل"
+      },
+      {
+        "es": "het kind met het badwater weggooien",
+        "ar": "يتخلص من النافع مع الضار"
+      },
+      {
+        "es": "op het verkeerde spoor zitten",
+        "ar": "يسير في اتجاه خاطئ"
+      },
+      {
+        "es": "over zijn eigen schaduw heen springen",
+        "ar": "يتغلب على تحفظاته"
+      },
+      {
+        "es": "de handdoek in de ring gooien",
+        "ar": "يستسلم"
+      },
+      {
+        "es": "naar alle waarschijnlijkheid",
+        "ar": "على الأرجح جداً"
+      },
+      {
+        "es": "ongeacht dat alles",
+        "ar": "بغض النظر عن كل ذلك"
+      },
+      {
+        "es": "desalniettemin",
+        "ar": "مع ذلك"
+      },
+      {
+        "es": "geenszins",
+        "ar": "كلا على الإطلاق"
+      },
+      {
+        "es": "laat staan",
+        "ar": "ناهيك عن"
+      },
+      {
+        "es": "bij gebrek aan",
+        "ar": "في ظل غياب"
+      },
+      {
+        "es": "uit hoofde van zijn functie",
+        "ar": "بمقتضى منصبه"
+      },
+      {
+        "es": "ter wille van de zaak",
+        "ar": "من أجل القضية ذاتها"
+      },
+      {
+        "es": "overeenkomstig",
+        "ar": "وفقاً لمقتضى"
+      },
+      {
+        "es": "onder voorbehoud",
+        "ar": "مع التحفظ"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البلاغة",
+        "cue": "de antifrase",
+        "ar": "التعبير بعكس المقصود",
+        "prompt": "Gebruik ‘de antifrase’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "het eufemisme",
+        "ar": "التلطيف اللفظي",
+        "prompt": "Verduidelijk de betekenis of functie van ‘het eufemisme’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "de metonymie",
+        "ar": "المجاز المرسل",
+        "prompt": "Bespreek hoe ‘de metonymie’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "de synecdoche",
+        "ar": "المجاز بعلاقة الجزء والكل",
+        "prompt": "Formuleer een kritische reactie waarin ‘de synecdoche’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "de hyperbool",
+        "ar": "المبالغة",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de hyperbool’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "de litotes",
+        "ar": "التعبير بالتقليل أو نفي الضد",
+        "prompt": "Gebruik ‘de litotes’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "de allegorie",
+        "ar": "التمثيل الرمزي",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de allegorie’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "de paradox",
+        "ar": "المفارقة",
+        "prompt": "Bespreek hoe ‘de paradox’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "de ironie",
+        "ar": "السخرية غير المباشرة",
+        "prompt": "Formuleer een kritische reactie waarin ‘de ironie’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "het sarcasme",
+        "ar": "التهكم اللاذع",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘het sarcasme’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de nuancering",
+        "ar": "إبراز الفروق الدقيقة",
+        "prompt": "Gebruik ‘de nuancering’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de gelaagdheid",
+        "ar": "تعدد الطبقات",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de gelaagdheid’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de dubbelzinnigheid",
+        "ar": "ازدواج المعنى",
+        "prompt": "Bespreek hoe ‘de dubbelzinnigheid’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "het understatement",
+        "ar": "التهوين",
+        "prompt": "Formuleer een kritische reactie waarin ‘het understatement’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de pointe",
+        "ar": "القفلة الطريفة أو المغزى",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de pointe’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de stijltrant",
+        "ar": "الطابع الأسلوبي",
+        "prompt": "Gebruik ‘de stijltrant’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "het stijlniveau",
+        "ar": "المستوى الأسلوبي",
+        "prompt": "Verduidelijk de betekenis of functie van ‘het stijlniveau’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de uitdrukking",
+        "ar": "التعبير الاصطلاحي",
+        "prompt": "Bespreek hoe ‘de uitdrukking’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de omschrijving",
+        "ar": "التعبير غير المباشر",
+        "prompt": "Formuleer een kritische reactie waarin ‘de omschrijving’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الأسلوب",
+        "cue": "de zinspeling",
+        "ar": "الإشارة الضمنية",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de zinspeling’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de epistemologie",
+        "ar": "نظرية المعرفة",
+        "prompt": "Gebruik ‘de epistemologie’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de ontologie",
+        "ar": "علم الوجود",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de ontologie’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "het determinisme",
+        "ar": "الحتمية",
+        "prompt": "Bespreek hoe ‘het determinisme’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de contingentie",
+        "ar": "عدم الضرورة وإمكان الاختلاف",
+        "prompt": "Formuleer een kritische reactie waarin ‘de contingentie’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de dialectiek",
+        "ar": "الجدل الفلسفي",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de dialectiek’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de hermeneutiek",
+        "ar": "علم التأويل",
+        "prompt": "Gebruik ‘de hermeneutiek’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de aporie",
+        "ar": "المعضلة التي يصعب حلها",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de aporie’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de transcendentie",
+        "ar": "التجاوز",
+        "prompt": "Bespreek hoe ‘de transcendentie’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de immanentie",
+        "ar": "المحايثة",
+        "prompt": "Formuleer een kritische reactie waarin ‘de immanentie’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "de doelrationaliteit",
+        "ar": "العقلانية الغائية",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de doelrationaliteit’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de cirkelredenering",
+        "ar": "الاستدلال الدائري",
+        "prompt": "Gebruik ‘de cirkelredenering’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de drogreden",
+        "ar": "الاستدلال المغلوط",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de drogreden’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de schijncorrelatie",
+        "ar": "الارتباط الظاهري",
+        "prompt": "Bespreek hoe ‘de schijncorrelatie’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "het interpretatiemonopolie",
+        "ar": "سلطة فرض التأويل",
+        "prompt": "Formuleer een kritische reactie waarin ‘het interpretatiemonopolie’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de instrumentalisering",
+        "ar": "التوظيف لأغراض خاصة",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de instrumentalisering’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de duiding",
+        "ar": "التأويل",
+        "prompt": "Gebruik ‘de duiding’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de contextualisering",
+        "ar": "وضع الشيء في سياقه",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de contextualisering’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de versimpeling",
+        "ar": "التبسيط المخل أو الاختزال",
+        "prompt": "Bespreek hoe ‘de versimpeling’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de toe-eigening",
+        "ar": "الاستحواذ أو التوظيف",
+        "prompt": "Formuleer een kritische reactie waarin ‘de toe-eigening’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "التحليل النقدي",
+        "cue": "de zelfreferentie",
+        "ar": "الإحالة إلى الذات",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de zelfreferentie’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de discretionaire beslissing",
+        "ar": "القرار التقديري",
+        "prompt": "Gebruik ‘de discretionaire beslissing’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de normenbotsing",
+        "ar": "تعارض القواعد",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de normenbotsing’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de wetsinterpretatie",
+        "ar": "تفسير القانون",
+        "prompt": "Bespreek hoe ‘de wetsinterpretatie’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de grondwettigheid",
+        "ar": "الدستورية",
+        "prompt": "Formuleer een kritische reactie waarin ‘de grondwettigheid’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de machtenscheiding",
+        "ar": "الفصل بين السلطات",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de machtenscheiding’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de subsidiariteit",
+        "ar": "مبدأ التفريع",
+        "prompt": "Gebruik ‘de subsidiariteit’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de legitimering",
+        "ar": "إضفاء الشرعية",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de legitimering’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de onverenigbaarheid",
+        "ar": "عدم التوافق",
+        "prompt": "Bespreek hoe ‘de onverenigbaarheid’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de willekeur",
+        "ar": "التعسف",
+        "prompt": "Formuleer een kritische reactie waarin ‘de willekeur’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "de rechtsgevolgen",
+        "ar": "الآثار القانونية",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de rechtsgevolgen’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "het vertelperspectief",
+        "ar": "منظور السرد",
+        "prompt": "Gebruik ‘het vertelperspectief’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "de karaktertekening",
+        "ar": "رسم الشخصيات",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de karaktertekening’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "de intertekstualiteit",
+        "ar": "التناص",
+        "prompt": "Bespreek hoe ‘de intertekstualiteit’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "het leidmotief",
+        "ar": "الموتيف المتكرر",
+        "prompt": "Formuleer een kritische reactie waarin ‘het leidmotief’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "het vervreemdingseffect",
+        "ar": "التغريب الفني",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘het vervreemdingseffect’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "de catharsis",
+        "ar": "التطهير الوجداني",
+        "prompt": "Gebruik ‘de catharsis’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "de receptie",
+        "ar": "التلقي",
+        "prompt": "Verduidelijk de betekenis of functie van ‘de receptie’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "de fictionaliteit",
+        "ar": "الطابع التخييلي",
+        "prompt": "Bespreek hoe ‘de fictionaliteit’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "de meerstemmigheid",
+        "ar": "تعدد الأصوات",
+        "prompt": "Formuleer een kritische reactie waarin ‘de meerstemmigheid’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الأدب",
+        "cue": "de beeldspraak",
+        "ar": "اللغة التصويرية",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de beeldspraak’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "suggereren",
+        "ar": "يوحي",
+        "prompt": "Gebruik ‘suggereren’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "subsumeren",
+        "ar": "يدرج تحت قاعدة عامة",
+        "prompt": "Verduidelijk de betekenis of functie van ‘subsumeren’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "extrapoleren",
+        "ar": "يستقرئ خارج نطاق البيانات",
+        "prompt": "Bespreek hoe ‘extrapoleren’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "postuleren",
+        "ar": "يفترض كمبدأ",
+        "prompt": "Formuleer een kritische reactie waarin ‘postuleren’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "doorkruisen",
+        "ar": "يعرقل أو يحبط",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘doorkruisen’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "bestendigen",
+        "ar": "يديم",
+        "prompt": "Gebruik ‘bestendigen’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "ontkennen",
+        "ar": "ينفي",
+        "prompt": "Verduidelijk de betekenis of functie van ‘ontkennen’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "herzien",
+        "ar": "يراجع ويعدل",
+        "prompt": "Bespreek hoe ‘herzien’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "reconstrueren",
+        "ar": "يعيد بناء",
+        "prompt": "Formuleer een kritische reactie waarin ‘reconstrueren’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "deconstrueren",
+        "ar": "يفكك البنية نقدياً",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘deconstrueren’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "scherp onderscheidend",
+        "ar": "دقيق التمييز",
+        "prompt": "Gebruik ‘scherp onderscheidend’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "subtiel",
+        "ar": "دقيق وخفي",
+        "prompt": "Verduidelijk de betekenis of functie van ‘subtiel’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "latent",
+        "ar": "كامن",
+        "prompt": "Bespreek hoe ‘latent’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "manifest",
+        "ar": "ظاهر",
+        "prompt": "Formuleer een kritische reactie waarin ‘manifest’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "obsoleet",
+        "ar": "متقادم",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘obsoleet’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "gedecideerd",
+        "ar": "حازم وصريح",
+        "prompt": "Gebruik ‘gedecideerd’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "stringent",
+        "ar": "محكم التسلسل المنطقي",
+        "prompt": "Verduidelijk de betekenis of functie van ‘stringent’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "paradigmatisch",
+        "ar": "نموذجي لنمط فكري",
+        "prompt": "Bespreek hoe ‘paradigmatisch’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "precair",
+        "ar": "هش أو غير مستقر",
+        "prompt": "Formuleer een kritische reactie waarin ‘precair’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "apodictisch",
+        "ar": "جازم لا يقبل النقاش",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘apodictisch’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "de spijker op zijn kop slaan",
+        "ar": "يصيب كبد الحقيقة",
+        "prompt": "Gebruik ‘de spijker op zijn kop slaan’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "om de hete brij heen draaien",
+        "ar": "يلف ويدور",
+        "prompt": "Verduidelijk de betekenis of functie van ‘om de hete brij heen draaien’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "iets op de lange baan schuiven",
+        "ar": "يؤجل الأمر باستمرار",
+        "prompt": "Bespreek hoe ‘iets op de lange baan schuiven’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "olie op het vuur gooien",
+        "ar": "يزيد الخلاف اشتعالاً",
+        "prompt": "Formuleer een kritische reactie waarin ‘olie op het vuur gooien’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "tussen de regels door lezen",
+        "ar": "يقرأ ما بين السطور",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘tussen de regels door lezen’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "door de bomen het bos niet meer zien",
+        "ar": "يغفل الصورة الكبرى بسبب التفاصيل",
+        "prompt": "Gebruik ‘door de bomen het bos niet meer zien’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "het kind met het badwater weggooien",
+        "ar": "يتخلص من النافع مع الضار",
+        "prompt": "Verduidelijk de betekenis of functie van ‘het kind met het badwater weggooien’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "op het verkeerde spoor zitten",
+        "ar": "يسير في اتجاه خاطئ",
+        "prompt": "Bespreek hoe ‘op het verkeerde spoor zitten’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "over zijn eigen schaduw heen springen",
+        "ar": "يتغلب على تحفظاته",
+        "prompt": "Formuleer een kritische reactie waarin ‘over zijn eigen schaduw heen springen’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "التعابير الاصطلاحية",
+        "cue": "de handdoek in de ring gooien",
+        "ar": "يستسلم",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘de handdoek in de ring gooien’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "naar alle waarschijnlijkheid",
+        "ar": "على الأرجح جداً",
+        "prompt": "Gebruik ‘naar alle waarschijnlijkheid’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "ongeacht dat alles",
+        "ar": "بغض النظر عن كل ذلك",
+        "prompt": "Verduidelijk de betekenis of functie van ‘ongeacht dat alles’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "desalniettemin",
+        "ar": "مع ذلك",
+        "prompt": "Bespreek hoe ‘desalniettemin’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "geenszins",
+        "ar": "كلا على الإطلاق",
+        "prompt": "Formuleer een kritische reactie waarin ‘geenszins’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "laat staan",
+        "ar": "ناهيك عن",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘laat staan’ voorkomt, met aandacht voor impliciete aannames."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "bij gebrek aan",
+        "ar": "في ظل غياب",
+        "prompt": "Gebruik ‘bij gebrek aan’ in een genuanceerde uiteenzetting en pas je taal aan het publiek aan."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "uit hoofde van zijn functie",
+        "ar": "بمقتضى منصبه",
+        "prompt": "Verduidelijk de betekenis of functie van ‘uit hoofde van zijn functie’ aan de hand van twee contrasterende contexten."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "ter wille van de zaak",
+        "ar": "من أجل القضية ذاتها",
+        "prompt": "Bespreek hoe ‘ter wille van de zaak’ een argument of interpretatie kan beïnvloeden."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "overeenkomstig",
+        "ar": "وفقاً لمقتضى",
+        "prompt": "Formuleer een kritische reactie waarin ‘overeenkomstig’ passend wordt gebruikt en licht je woordkeuze toe."
+      },
+      {
+        "topic": "التعبيرات المتقدمة",
+        "cue": "onder voorbehoud",
+        "ar": "مع التحفظ",
+        "prompt": "Ontwikkel een overtuigende redenering waarin ‘onder voorbehoud’ voorkomt, met aandacht voor impliciete aannames."
+      }
+    ]
+  }
+}

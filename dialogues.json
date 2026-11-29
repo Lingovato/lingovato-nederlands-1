@@ -1,0 +1,938 @@
+[
+  {
+    "id": "a1-1",
+    "level": "A1",
+    "title": "التعارف",
+    "icon": "👋",
+    "es": "Kennismaken",
+    "goal": "تقديم النفس",
+    "turns": [
+      [
+        "Hallo! Hoe heet je?",
+        "مرحباً! ما اسمك؟"
+      ],
+      [
+        "Ik heet Lina. En jij?",
+        "اسمي لينا، وأنت؟"
+      ],
+      [
+        "Ik ben Paul. Waar kom je vandaan?",
+        "أنا بول. من أين أنت؟"
+      ],
+      [
+        "Ik kom uit Egypte. Aangenaam!",
+        "أنا من مصر. تشرفت بمعرفتك!"
+      ]
+    ]
+  },
+  {
+    "id": "a1-2",
+    "level": "A1",
+    "title": "المقهى",
+    "icon": "☕",
+    "es": "In het café",
+    "goal": "طلب مشروب",
+    "turns": [
+      [
+        "Wat wilt u drinken?",
+        "ماذا ترغب في شربه؟"
+      ],
+      [
+        "Een koffie, alstublieft.",
+        "قهوة من فضلك."
+      ],
+      [
+        "Met melk?",
+        "مع الحليب؟"
+      ],
+      [
+        "Nee, bedankt.",
+        "لا، شكراً."
+      ]
+    ]
+  },
+  {
+    "id": "a1-3",
+    "level": "A1",
+    "title": "العائلة",
+    "icon": "👪",
+    "es": "Mijn familie",
+    "goal": "وصف الأسرة",
+    "turns": [
+      [
+        "Heb je broers of zussen?",
+        "هل لديك إخوة وأخوات؟"
+      ],
+      [
+        "Ja, ik heb een zus.",
+        "نعم، لدي أخت."
+      ],
+      [
+        "Hoe heet ze?",
+        "ما اسمها؟"
+      ],
+      [
+        "Ze heet Sara.",
+        "اسمها سارة."
+      ]
+    ]
+  },
+  {
+    "id": "a1-4",
+    "level": "A1",
+    "title": "التسوق",
+    "icon": "🛍️",
+    "es": "In de winkel",
+    "goal": "السؤال عن السعر",
+    "turns": [
+      [
+        "Hoeveel kost dit overhemd?",
+        "كم سعر هذا القميص؟"
+      ],
+      [
+        "Het kost twintig euro.",
+        "سعره عشرون يورو."
+      ],
+      [
+        "Mag ik het passen?",
+        "هل يمكنني تجربته؟"
+      ],
+      [
+        "Natuurlijk!",
+        "بالتأكيد!"
+      ]
+    ]
+  },
+  {
+    "id": "a1-5",
+    "level": "A1",
+    "title": "الاتجاهات",
+    "icon": "📍",
+    "es": "De weg vragen",
+    "goal": "السؤال عن مكان",
+    "turns": [
+      [
+        "Pardon, waar is het station?",
+        "عذراً، أين المحطة؟"
+      ],
+      [
+        "Het is naast de bank.",
+        "إنها بجوار البنك."
+      ],
+      [
+        "Is het ver?",
+        "هل هي بعيدة؟"
+      ],
+      [
+        "Nee, vijf minuten lopen.",
+        "لا، خمس دقائق سيراً."
+      ]
+    ]
+  },
+  {
+    "id": "a1-6",
+    "level": "A1",
+    "title": "الروتين",
+    "icon": "⏰",
+    "es": "Mijn dagelijkse routine",
+    "goal": "وصف اليوم",
+    "turns": [
+      [
+        "Hoe laat sta je op?",
+        "متى تستيقظ؟"
+      ],
+      [
+        "Ik sta om zeven uur op.",
+        "أستيقظ في السابعة."
+      ],
+      [
+        "Wat doe je daarna?",
+        "ماذا تفعل بعد ذلك؟"
+      ],
+      [
+        "Ik ontbijt.",
+        "أتناول إفطاري."
+      ]
+    ]
+  },
+  {
+    "id": "a2-1",
+    "level": "A2",
+    "title": "الفندق",
+    "icon": "🏨",
+    "es": "In het hotel",
+    "goal": "تأكيد الحجز",
+    "turns": [
+      [
+        "Hebt u gereserveerd?",
+        "هل حجزت؟"
+      ],
+      [
+        "Ja, op naam van Karim Ali.",
+        "نعم، باسم كريم علي."
+      ],
+      [
+        "Hoeveel nachten blijft u?",
+        "كم ليلة ستقيم؟"
+      ],
+      [
+        "Drie nachten. Is het ontbijt inbegrepen?",
+        "ثلاث ليالٍ. هل الإفطار مشمول؟"
+      ]
+    ]
+  },
+  {
+    "id": "a2-2",
+    "level": "A2",
+    "title": "العيادة",
+    "icon": "🩺",
+    "es": "Bij de huisarts",
+    "goal": "وصف الأعراض",
+    "turns": [
+      [
+        "Waar hebt u last van?",
+        "ما الذي يزعجك صحياً؟"
+      ],
+      [
+        "Ik heb sinds gisteren keelpijn.",
+        "يؤلمني حلقي منذ أمس."
+      ],
+      [
+        "Hebt u koorts?",
+        "هل لديك حمى؟"
+      ],
+      [
+        "Nee, maar ik hoest veel.",
+        "لا، لكنني أسعل كثيراً."
+      ]
+    ]
+  },
+  {
+    "id": "a2-3",
+    "level": "A2",
+    "title": "السفر",
+    "icon": "🚆",
+    "es": "Op het station",
+    "goal": "شراء تذكرة",
+    "turns": [
+      [
+        "Wilt u een enkele reis?",
+        "هل ترغب في تذكرة ذهاب فقط؟"
+      ],
+      [
+        "Nee, een retour naar Utrecht.",
+        "لا، ذهاباً وإياباً إلى أوترخت."
+      ],
+      [
+        "Wanneer wilt u reizen?",
+        "متى ترغب في السفر؟"
+      ],
+      [
+        "Morgenochtend, als het kan.",
+        "غداً صباحاً إن أمكن."
+      ]
+    ]
+  },
+  {
+    "id": "a2-4",
+    "level": "A2",
+    "title": "المطعم",
+    "icon": "🍽️",
+    "es": "In het restaurant",
+    "goal": "طلب وجبة",
+    "turns": [
+      [
+        "Hebt u al gekozen?",
+        "هل اخترت بالفعل؟"
+      ],
+      [
+        "Ik wil graag vis met rijst.",
+        "أود السمك مع الأرز."
+      ],
+      [
+        "Wat wilt u daarbij drinken?",
+        "ماذا ترغب أن تشرب معه؟"
+      ],
+      [
+        "Een fles plat water, alstublieft.",
+        "زجاجة ماء غير غازي، من فضلك."
+      ]
+    ]
+  },
+  {
+    "id": "a2-5",
+    "level": "A2",
+    "title": "العطلة",
+    "icon": "🏖️",
+    "es": "Op vakantie",
+    "goal": "الحديث عن الماضي",
+    "turns": [
+      [
+        "Wat heb je in de vakantie gedaan?",
+        "ماذا فعلت في العطلة؟"
+      ],
+      [
+        "Ik was met mijn familie in Rotterdam.",
+        "كنت مع عائلتي في روتردام."
+      ],
+      [
+        "Vonden jullie de stad mooi?",
+        "هل أعجبتكم المدينة؟"
+      ],
+      [
+        "Ja, vooral de haven.",
+        "نعم، خصوصاً الميناء."
+      ]
+    ]
+  },
+  {
+    "id": "a2-6",
+    "level": "A2",
+    "title": "الدعوة",
+    "icon": "📅",
+    "es": "Een uitnodiging",
+    "goal": "ترتيب لقاء",
+    "turns": [
+      [
+        "Heb je zaterdagavond tijd?",
+        "هل لديك وقت مساء السبت؟"
+      ],
+      [
+        "Ja, waarom?",
+        "نعم، لماذا؟"
+      ],
+      [
+        "Zullen we samen naar de bioscoop gaan?",
+        "هل نذهب إلى السينما معاً؟"
+      ],
+      [
+        "Graag, laten we om acht uur afspreken.",
+        "بكل سرور، لنلتقِ في الثامنة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-1",
+    "level": "B1",
+    "title": "التجارب",
+    "icon": "🌍",
+    "es": "Ervaringen delen",
+    "goal": "سرد تجربة",
+    "turns": [
+      [
+        "Heb je ooit in het buitenland gewoond?",
+        "هل عشت في الخارج من قبل؟"
+      ],
+      [
+        "Ja, ik heb een jaar in Amsterdam doorgebracht.",
+        "نعم، قضيت عاماً في أمستردام."
+      ],
+      [
+        "Wat heeft de meeste indruk op je gemaakt?",
+        "ما أكثر شيء أثر فيك؟"
+      ],
+      [
+        "Ik heb geleerd me aan nieuwe gewoonten aan te passen.",
+        "تعلمت التأقلم مع عادات جديدة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-2",
+    "level": "B1",
+    "title": "العمل",
+    "icon": "💼",
+    "es": "Een sollicitatiegesprek",
+    "goal": "عرض المهارات",
+    "turns": [
+      [
+        "Waarom wilt u bij ons werken?",
+        "لماذا ترغب في العمل لدينا؟"
+      ],
+      [
+        "Ik wil mijn communicatieve vaardigheden verbeteren.",
+        "أود تحسين مهارات التواصل لدي."
+      ],
+      [
+        "Hebt u al ervaring op dit gebied?",
+        "هل لديك خبرة سابقة في هذا المجال؟"
+      ],
+      [
+        "Ja, ik heb aan vergelijkbare projecten meegewerkt.",
+        "نعم، شاركت في مشاريع مشابهة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-3",
+    "level": "B1",
+    "title": "النصيحة",
+    "icon": "💬",
+    "es": "Advies geven",
+    "goal": "تقديم اقتراح",
+    "turns": [
+      [
+        "Ik maak nauwelijks vooruitgang met mijn Nederlands.",
+        "بالكاد أحرز تقدماً في تعلم الهولندية."
+      ],
+      [
+        "Je zou elke dag een beetje moeten oefenen.",
+        "ينبغي أن تتدرب قليلاً كل يوم."
+      ],
+      [
+        "Hoe kan ik mijn luistervaardigheid verbeteren?",
+        "كيف يمكنني تحسين فهمي السمعي؟"
+      ],
+      [
+        "Luister naar een podcast die bij je niveau past.",
+        "استمع إلى بودكاست يناسب مستواك."
+      ]
+    ]
+  },
+  {
+    "id": "b1-4",
+    "level": "B1",
+    "title": "الشكوى",
+    "icon": "🛠️",
+    "es": "Een klacht indienen",
+    "goal": "حل مشكلة",
+    "turns": [
+      [
+        "Waarmee kan ik u helpen?",
+        "كيف يمكنني مساعدتك؟"
+      ],
+      [
+        "Het apparaat dat ik gekocht heb, werkt niet.",
+        "الجهاز الذي اشتريته لا يعمل."
+      ],
+      [
+        "Wilt u het omruilen of uw geld terug?",
+        "هل تفضل الاستبدال أم استرداد المال؟"
+      ],
+      [
+        "Ik krijg liever mijn geld terug.",
+        "أفضل استرداد مالي."
+      ]
+    ]
+  },
+  {
+    "id": "b1-5",
+    "level": "B1",
+    "title": "الذكريات",
+    "icon": "📖",
+    "es": "Herinneringen",
+    "goal": "سرد أحداث",
+    "turns": [
+      [
+        "Wat gebeurde er tijdens jullie wandeling?",
+        "ماذا حدث أثناء رحلتكم سيراً؟"
+      ],
+      [
+        "Terwijl we onderweg waren, begon het te regenen.",
+        "بينما كنا في الطريق بدأ المطر."
+      ],
+      [
+        "Wat deden jullie toen?",
+        "كيف تصرفتم؟"
+      ],
+      [
+        "We vonden een schuilplaats langs het pad.",
+        "وجدنا مأوى قرب المسار."
+      ]
+    ]
+  },
+  {
+    "id": "b1-6",
+    "level": "B1",
+    "title": "المشروع",
+    "icon": "🎯",
+    "es": "Een project organiseren",
+    "goal": "التخطيط الجماعي",
+    "turns": [
+      [
+        "Wanneer moeten we de zaal klaarmaken?",
+        "متى ينبغي أن نجهز القاعة؟"
+      ],
+      [
+        "We kunnen het beste vrijdag beginnen.",
+        "من الأفضل أن نبدأ يوم الجمعة."
+      ],
+      [
+        "Wie zorgt voor de uitnodigingen?",
+        "من يتولى الدعوات؟"
+      ],
+      [
+        "Ik kan ze morgen versturen.",
+        "يمكنني إرسالها غداً."
+      ]
+    ]
+  },
+  {
+    "id": "b2-1",
+    "level": "B2",
+    "title": "التكنولوجيا",
+    "icon": "💻",
+    "es": "Technologie en samenleving",
+    "goal": "عرض حجج",
+    "turns": [
+      [
+        "Brengen sociale media mensen echt dichter bij elkaar?",
+        "هل تقرب وسائل التواصل الناس حقاً؟"
+      ],
+      [
+        "Dat hangt af van hoe we ze gebruiken.",
+        "يعتمد على طريقة استخدامها."
+      ],
+      [
+        "Kun je je argument toelichten?",
+        "هل يمكنك توضيح حجتك؟"
+      ],
+      [
+        "Ze maken contact gemakkelijker, maar kunnen eenzaamheid versterken.",
+        "تسهل التواصل لكنها قد تعزز الوحدة."
+      ]
+    ]
+  },
+  {
+    "id": "b2-2",
+    "level": "B2",
+    "title": "البيئة",
+    "icon": "🌱",
+    "es": "Het milieu",
+    "goal": "اقتراح حلول",
+    "turns": [
+      [
+        "Hoe zou je de uitstoot in jouw stad verminderen?",
+        "كيف ستخفض الانبعاثات في مدينتك؟"
+      ],
+      [
+        "Ik zou het openbaar vervoer uitbreiden.",
+        "سأوسع وسائل النقل العام."
+      ],
+      [
+        "Zou die maatregel voldoende zijn?",
+        "هل يكفي هذا الإجراء؟"
+      ],
+      [
+        "Fietsen zou ook aantrekkelijker moeten worden gemaakt.",
+        "ينبغي أيضاً جعل ركوب الدراجات أكثر جاذبية."
+      ]
+    ]
+  },
+  {
+    "id": "b2-3",
+    "level": "B2",
+    "title": "التفاوض",
+    "icon": "🤝",
+    "es": "Onderhandelen",
+    "goal": "التوصل إلى اتفاق",
+    "turns": [
+      [
+        "Uw voorstel overschrijdt ons budget.",
+        "عرضكم يتجاوز ميزانيتنا."
+      ],
+      [
+        "We kunnen de omvang van de dienstverlening aanpassen.",
+        "يمكننا تعديل نطاق الخدمات."
+      ],
+      [
+        "Onder welke voorwaarde zou u de prijs verlagen?",
+        "بأي شرط ستخفضون السعر؟"
+      ],
+      [
+        "Op voorwaarde dat de termijn wordt verlengd.",
+        "بشرط تمديد المهلة."
+      ]
+    ]
+  },
+  {
+    "id": "b2-4",
+    "level": "B2",
+    "title": "التعليم",
+    "icon": "🎓",
+    "es": "Onderwijs",
+    "goal": "مناقشة بدائل",
+    "turns": [
+      [
+        "Wat zou je aan het onderwijssysteem veranderen?",
+        "ماذا ستغير في نظام التعليم؟"
+      ],
+      [
+        "Ik zou meer ruimte geven aan kritisch denken.",
+        "سأعطي مساحة أكبر للتفكير النقدي."
+      ],
+      [
+        "Hoe zou dat in de praktijk kunnen?",
+        "كيف يمكن تنفيذ ذلك عملياً؟"
+      ],
+      [
+        "Door middel van discussies en groepsprojecten.",
+        "من خلال النقاشات والمشاريع الجماعية."
+      ]
+    ]
+  },
+  {
+    "id": "b2-5",
+    "level": "B2",
+    "title": "العمل عن بعد",
+    "icon": "⚖️",
+    "es": "Thuiswerken",
+    "goal": "الاختلاف بأدب",
+    "turns": [
+      [
+        "Thuiswerken is altijd efficiënter.",
+        "العمل من المنزل أكثر كفاءة دائماً."
+      ],
+      [
+        "Daar ben ik het niet helemaal mee eens.",
+        "لا أتفق تماماً مع هذا الرأي."
+      ],
+      [
+        "Waarom twijfel je daaraan?",
+        "ما الذي يجعلك متشككاً؟"
+      ],
+      [
+        "We moeten rekening houden met de taken en behoeften van ieder team.",
+        "يجب مراعاة مهام واحتياجات كل فريق."
+      ]
+    ]
+  },
+  {
+    "id": "b2-6",
+    "level": "B2",
+    "title": "الإعلام",
+    "icon": "📰",
+    "es": "Media en bronnen",
+    "goal": "تقييم المصادر",
+    "turns": [
+      [
+        "Waarom twijfel je aan dit nieuwsbericht?",
+        "لماذا تشك في هذا الخبر؟"
+      ],
+      [
+        "Er wordt geen controleerbare bron genoemd.",
+        "لا يُذكر مصدر يمكن التحقق منه."
+      ],
+      [
+        "Hoe kunnen we de geloofwaardigheid toetsen?",
+        "كيف نتحقق من المصداقية؟"
+      ],
+      [
+        "Door onafhankelijke bronnen te vergelijken.",
+        "بمقارنة مصادر مستقلة."
+      ]
+    ]
+  },
+  {
+    "id": "c1-1",
+    "level": "C1",
+    "title": "الاقتصاد",
+    "icon": "📊",
+    "es": "Een houdbaar economisch model",
+    "goal": "تحليل التداعيات",
+    "turns": [
+      [
+        "In hoeverre is dit model op lange termijn houdbaar?",
+        "إلى أي مدى يمكن استمرار هذا النموذج على المدى الطويل؟"
+      ],
+      [
+        "De verdelingseffecten verdienen nader onderzoek.",
+        "ينبغي دراسة آثاره التوزيعية بمزيد من الدقة."
+      ],
+      [
+        "Welke aspecten verdienen bijzondere aandacht?",
+        "أي الجوانب تستحق اهتماماً خاصاً؟"
+      ],
+      [
+        "De concentratie van vermogen en de toegang tot basisvoorzieningen.",
+        "تركز الثروة والوصول إلى الخدمات الأساسية."
+      ]
+    ]
+  },
+  {
+    "id": "c1-2",
+    "level": "C1",
+    "title": "البحث",
+    "icon": "🔬",
+    "es": "Onderzoek presenteren",
+    "goal": "التحفظ العلمي",
+    "turns": [
+      [
+        "Welke conclusies kunnen we uit deze gegevens trekken?",
+        "ما الاستنتاجات الممكنة من هذه البيانات؟"
+      ],
+      [
+        "Ze tonen een samenhang aan zonder causaliteit te bewijzen.",
+        "تظهر ارتباطاً دون إثبات السببية."
+      ],
+      [
+        "Hoe zou u de bewijskracht vergroten?",
+        "كيف ستزيد قوة الدلالة؟"
+      ],
+      [
+        "Ik zou verstorende factoren controleren en de steekproef uitbreiden.",
+        "سأضبط العوامل المربكة وأوسع العينة."
+      ]
+    ]
+  },
+  {
+    "id": "c1-3",
+    "level": "C1",
+    "title": "إدارة الخلافات",
+    "icon": "🤝",
+    "es": "Consensus bereiken",
+    "goal": "الوساطة",
+    "turns": [
+      [
+        "Het voorstel heeft tot aanzienlijke controverse geleid.",
+        "أثار المقترح جدلاً كبيراً."
+      ],
+      [
+        "Het lijkt zinvol eerst de overeenkomsten in kaart te brengen.",
+        "من المفيد تحديد نقاط الاتفاق أولاً."
+      ],
+      [
+        "Hoe gaat u met de resterende verschillen om?",
+        "كيف تتعامل مع الخلافات المتبقية؟"
+      ],
+      [
+        "Ik zou ervoor zorgen dat alle standpunten worden gehoord.",
+        "سأحرص على أن تُسمع جميع المواقف."
+      ]
+    ]
+  },
+  {
+    "id": "c1-4",
+    "level": "C1",
+    "title": "الثقافة",
+    "icon": "🎭",
+    "es": "Taal en identiteit",
+    "goal": "شرح مفهوم",
+    "turns": [
+      [
+        "In hoeverre bepaalt taal onze identiteit?",
+        "إلى أي مدى تشكل اللغة هويتنا؟"
+      ],
+      [
+        "Taal beïnvloedt hoe we onze omgeving waarnemen.",
+        "تؤثر في كيفية إدراكنا لمحيطنا."
+      ],
+      [
+        "Kunt u die gedachte verder uitwerken?",
+        "هل يمكنك التعمق في هذه الفكرة؟"
+      ],
+      [
+        "Identiteit ontstaat door het samenspel van uiteenlopende sociale ervaringen.",
+        "تنشأ الهوية من تفاعل تجارب اجتماعية متنوعة."
+      ]
+    ]
+  },
+  {
+    "id": "c1-5",
+    "level": "C1",
+    "title": "النقد الإعلامي",
+    "icon": "⚖️",
+    "es": "Mediakritiek",
+    "goal": "تقييم التغطية الإعلامية",
+    "turns": [
+      [
+        "Vindt u de weergave evenwichtig?",
+        "هل تعتبر العرض متوازناً؟"
+      ],
+      [
+        "Enkele wezenlijke verbanden blijven buiten beschouwing.",
+        "إنه يغفل بعض الروابط الجوهرية."
+      ],
+      [
+        "Waar baseert u dat op?",
+        "على أي أساس تستند؟"
+      ],
+      [
+        "Op de selectieve keuze van gegevens en stemmen.",
+        "إلى الانتقائية في اختيار البيانات والأصوات."
+      ]
+    ]
+  },
+  {
+    "id": "c1-6",
+    "level": "C1",
+    "title": "الوساطة المهنية",
+    "icon": "🎤",
+    "es": "Professionele bemiddeling",
+    "goal": "تيسير الحوار",
+    "turns": [
+      [
+        "De standpunten lijken te zijn verhard.",
+        "يبدو أن المواقف أصبحت متصلبة."
+      ],
+      [
+        "We moeten de belangen achter de eisen achterhalen.",
+        "ينبغي تحديد المصالح وراء المطالب."
+      ],
+      [
+        "Hoe kan het gesprek weer op gang worden gebracht?",
+        "كيف يمكن إعادة فتح باب الحوار؟"
+      ],
+      [
+        "Door de zorgen te parafraseren zonder ze voortijdig te beoordelen.",
+        "بإعادة صياغة المخاوف دون تقييم متسرع."
+      ]
+    ]
+  },
+  {
+    "id": "c2-1",
+    "level": "C2",
+    "title": "البلاغة",
+    "icon": "🏛️",
+    "es": "Retoriek en overtuiging",
+    "goal": "تفكيك حجة",
+    "turns": [
+      [
+        "Is dit standpunt niet innerlijk tegenstrijdig?",
+        "أليس هذا الموقف متناقضاً في ذاته؟"
+      ],
+      [
+        "Alleen schijnbaar, als we de context buiten beschouwing laten.",
+        "ظاهرياً فقط إذا أغفلنا السياق."
+      ],
+      [
+        "Hoe zou u de vermeende tegenstrijdigheid oplossen?",
+        "كيف تحل التناقض المزعوم؟"
+      ],
+      [
+        "Door onderscheid te maken tussen het beginsel en de concrete toepassing ervan.",
+        "بالتمييز بين المبدأ وتطبيقه المحدد."
+      ]
+    ]
+  },
+  {
+    "id": "c2-2",
+    "level": "C2",
+    "title": "التعبيرات الاصطلاحية",
+    "icon": "🗣️",
+    "es": "Idiomatische uitdrukkingen",
+    "goal": "فهم المجاز",
+    "turns": [
+      [
+        "Hoe zijn de onderhandelingen verlopen?",
+        "كيف سارت المفاوضات؟"
+      ],
+      [
+        "Aanvankelijk draaide iedereen om de hete brij heen.",
+        "في البداية كان الجميع يلف ويدور."
+      ],
+      [
+        "En uiteindelijk?",
+        "وفي النهاية؟"
+      ],
+      [
+        "Een collega sloeg met haar vraag de spijker op zijn kop.",
+        "أصابت زميلة كبد الحقيقة بسؤالها."
+      ]
+    ]
+  },
+  {
+    "id": "c2-3",
+    "level": "C2",
+    "title": "الأدب",
+    "icon": "📚",
+    "es": "Literaire kritiek",
+    "goal": "تفسير النص",
+    "turns": [
+      [
+        "Hoe interpreteert u het einde van de roman?",
+        "كيف تفسر نهاية الرواية؟"
+      ],
+      [
+        "Daarin krijgt de kritiek op maatschappelijke conventies een geconcentreerde vorm.",
+        "تتكثف فيها الانتقادات للأعراف الاجتماعية."
+      ],
+      [
+        "Waarop baseert u deze lezing?",
+        "على ماذا تستند هذه القراءة؟"
+      ],
+      [
+        "Op het bewust opengehouden vertelperspectief.",
+        "إلى منظور السرد المتروك مفتوحاً عمداً."
+      ]
+    ]
+  },
+  {
+    "id": "c2-4",
+    "level": "C2",
+    "title": "الدبلوماسية",
+    "icon": "🌐",
+    "es": "Diplomatiek overleg",
+    "goal": "تفاوض دقيق",
+    "turns": [
+      [
+        "Is een multilaterale overeenkomst überhaupt denkbaar?",
+        "هل يمكن تصور اتفاق متعدد الأطراف أصلاً؟"
+      ],
+      [
+        "Mits de wezenlijke belangen van iedere partij gewaarborgd blijven.",
+        "بشرط صون المصالح الأساسية لكل طرف."
+      ],
+      [
+        "En als de meningsverschillen voortduren?",
+        "وإذا استمرت الخلافات؟"
+      ],
+      [
+        "Dan zouden alternatieve compromisformules verkend moeten worden.",
+        "حينها ينبغي استكشاف صيغ تسوية بديلة."
+      ]
+    ]
+  },
+  {
+    "id": "c2-5",
+    "level": "C2",
+    "title": "السخرية",
+    "icon": "💡",
+    "es": "Ironie en nuances",
+    "goal": "فهم التلميح",
+    "turns": [
+      [
+        "Hij noemde de bijeenkomst een doorslaand succes.",
+        "وصف الاجتماع بأنه نجاح ساحق."
+      ],
+      [
+        "Afgaande op zijn toon was dat vermoedelijk ironisch bedoeld.",
+        "يبدو من نبرته أنه كان يقصد السخرية."
+      ],
+      [
+        "Waar wilde hij op zinspelen?",
+        "إلى ماذا أراد التلميح؟"
+      ],
+      [
+        "Dat het resultaat achterbleef bij de verwachtingen.",
+        "أن النتيجة جاءت دون التوقعات."
+      ]
+    ]
+  },
+  {
+    "id": "c2-6",
+    "level": "C2",
+    "title": "الأسلوب والجمهور",
+    "icon": "🧩",
+    "es": "Stijl en publiek",
+    "goal": "تكييف الخطاب",
+    "turns": [
+      [
+        "Hoe kan dezelfde boodschap voor leken worden geformuleerd?",
+        "كيف تصاغ الرسالة نفسها لغير المتخصصين؟"
+      ],
+      [
+        "Ik zou de terminologie vereenvoudigen zonder de inhoud te verschralen.",
+        "سأبسط المصطلحات دون اختزال المضمون."
+      ],
+      [
+        "Waar ligt daarbij de beslissende grens?",
+        "أين يكمن الحد الفاصل الحاسم؟"
+      ],
+      [
+        "Daar waar begrijpelijkheid ten koste gaat van feitelijke precisie.",
+        "حين تصبح سهولة الفهم على حساب الدقة الموضوعية."
+      ]
+    ]
+  }
+]
